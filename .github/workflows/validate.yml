@@ -1,0 +1,29 @@
+name: Validate collection drafts
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  draft-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check schemas and backward compatibility
+        shell: pwsh
+        env:
+          BASE_COMMIT: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          $arguments = @{ SelfTest = $true }
+          if ($env:BASE_COMMIT -and $env:BASE_COMMIT -ne ('0' * 40)) {
+            $arguments.BaseCommit = $env:BASE_COMMIT
+          }
+          & ./tools/Test-Collection.ps1 @arguments

@@ -1,0 +1,14 @@
+# Local edits, editor state and validation output
+/.idea/
+/.vscode/
+/obj/
+/out/
+*.tmp
+*.log
+.env
+.env.*
+*.key
+*.pfx
+*.pem
+*.studiowire.json
+*.studiowire-device.json

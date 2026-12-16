@@ -1,0 +1,47 @@
+{
+  "catalogVersion": "1.0.0",
+  "categories": {
+    "video": {"name": "Video", "aliases": [], "color": "#2563EB"},
+    "audio": {"name": "Audio", "aliases": [], "color": "#DC2626"},
+    "network": {"name": "Network", "aliases": [], "color": "#059669"},
+    "reference": {"name": "Reference", "aliases": [], "color": "#7C3AED"},
+    "rf": {"name": "RF", "aliases": [], "color": "#D97706"},
+    "control": {"name": "Control", "aliases": [], "color": "#475569"},
+    "av": {"name": "AV", "aliases": [], "color": "#2563EB"}
+  },
+  "frameFamilies": {
+    "lynx": {"name": "LYNX", "aliases": []},
+    "yellobrik": {"name": "LYNX yellobrik", "aliases": []},
+    "calrec": {"name": "Calrec modular I/O", "aliases": []},
+    "opengear": {"name": "openGear", "aliases": []}
+  },
+  "connectors": {
+    "bnc": {"name": "BNC", "aliases": [], "channels": 1, "categories": ["video", "reference"]},
+    "micro-bnc": {"name": "Micro BNC", "aliases": [], "channels": 1, "categories": ["video"]},
+    "hd-bnc": {"name": "HD-BNC", "aliases": [], "channels": 1, "categories": ["video", "reference", "audio"]},
+    "hdmi": {"name": "HDMI", "aliases": [], "channels": 1, "categories": ["video"]},
+    "dvi": {"name": "DVI", "aliases": [], "channels": 1, "categories": ["av"]},
+    "sfp": {"name": "SFP", "aliases": [], "channels": 1, "categories": ["video", "audio"]},
+    "rca": {"name": "RCA", "aliases": [], "channels": 1, "categories": ["audio"]},
+    "xlr": {"name": "XLR", "aliases": [], "channels": 1, "categories": ["audio"]},
+    "db25-8": {"name": "DB25", "aliases": [], "channels": 8, "categories": ["audio"]},
+    "db25-1": {
+      "name": "DB25",
+      "aliases": [],
+      "channels": 1,
+      "categories": ["audio"],
+      "hold": "Verify the proposed single-channel DB25 layout against physical hardware before release. Do not substitute the eight-channel configuration."
+    },
+    "screw-3": {"name": "3-pin screw terminal", "aliases": [], "channels": 1, "categories": ["audio"]},
+    "rj45": {"name": "RJ45", "aliases": [], "channels": 1, "categories": ["network"]},
+    "ethercon": {"name": "etherCON", "aliases": [], "channels": 1, "categories": ["network"]},
+    "gpio": {"name": "GPIO", "aliases": [], "channels": 1, "categories": ["control"]},
+    "rj45-gpi": {"name": "RJ45 GPI", "aliases": [], "channels": 4, "categories": ["control"]},
+    "usb-mini-b": {"name": "USB Mini-B", "aliases": [], "channels": 1, "categories": ["control"]},
+    "usb-a": {"name": "USB-A", "aliases": [], "channels": 1, "categories": ["control"]},
+    "usb-c": {"name": "USB-C", "aliases": ["USB Type-C", "USB-Type C"], "channels": 1, "categories": ["control", "video"]},
+    "usb-micro-b": {"name": "USB Micro-B", "aliases": [], "channels": 1, "categories": ["control"]},
+    "lemo-4": {"name": "LEMO 4-pin", "aliases": [], "channels": 1, "categories": ["control"]},
+    "fiber": {"name": "Fiber", "aliases": [], "channels": 1, "categories": ["video", "network", "audio"]}
+  }
+}
