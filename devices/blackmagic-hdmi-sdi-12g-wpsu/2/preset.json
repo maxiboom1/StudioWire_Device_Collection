@@ -1,0 +1,159 @@
+{
+  "protocolVersion": "1.0.0",
+  "entryId": "blackmagic-hdmi-sdi-12g-wpsu",
+  "revision": 2,
+  "catalogVersion": "1.0.0",
+  "manufacturer": "Blackmagic Design",
+  "name": "HDMI to SDI 12G",
+  "subName": "HDMI-SDI-12G",
+  "category": "video",
+  "hardwareRevision": "wPSU package with power adapter. Board revision unspecified.",
+  "product": "https://www.blackmagicdesign.com/products/microconverters/techspecs/W-CONU-20",
+  "roots": [
+    "wpsu"
+  ],
+  "profiles": {
+    "wpsu": {
+      "kind": "device",
+      "model": "Micro Converter HDMI to SDI 12G wPSU",
+      "layout": "converter",
+      "sources": [
+        "spec",
+        "manual"
+      ],
+      "rackSizeRu": null,
+      "variant": "Supplied power adapter"
+    }
+  },
+  "layouts": {
+    "converter": {
+      "sources": [
+        "spec",
+        "manual"
+      ],
+      "io": [
+        {
+          "id": "hdmi-in",
+          "name": "HDMI IN",
+          "category": "video",
+          "connector": "hdmi",
+          "quantity": 1,
+          "channels": [
+            "input"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "HDMI Type A"
+          ]
+        },
+        {
+          "id": "sdi-out",
+          "name": "SDI OUT",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 2,
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "SDI copies of one source"
+          ]
+        },
+        {
+          "id": "usb",
+          "name": "USB SETUP",
+          "category": "control",
+          "connector": "usb-c",
+          "quantity": 1,
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Setup",
+            "Updates",
+            "Power"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "spec": {
+      "url": "https://www.blackmagicdesign.com/api/print/to-pdf/products/microconverters/techspecs/W-CONU-20?filename=micro-converter-hdmi-to-sdi-12g-w-psu-techspecs.pdf",
+      "section": "Micro Converter HDMI to SDI 12G wPSU. Page 1, connections and socket diagram. Page 3, power and included adapter.",
+      "revision": null,
+      "accessed": "2026-12-17"
+    },
+    "manual": {
+      "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicConvertersManual.pdf?_v=1723186810000#page=22",
+      "section": "Blackmagic Converters, page 22. Micro Converter HDMI to SDI 12G, connector callouts 1 to 4.",
+      "revision": "July 2024",
+      "accessed": "2026-12-17"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Matched the wPSU model and included power adapter to the technical specifications. No rack position is assigned.",
+      "One HDMI input feeds both BNC outputs. The numbers distinguish two sockets carrying the same video.",
+      "USB SETUP is one bidirectional Control port for setup and updates. The same USB-C socket also supplies power.",
+      "The original StudioWire diagram follows the manual callouts. It is a schematic. No internal pin assignments are asserted."
+    ],
+    "openQuestions": []
+  },
+  "assets": {
+    "socket-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "5fbe3a3e67fc197fe55789a9cb55a6a0f40846b6d9cb8407a3a8740ee51c48e6",
+      "rights": "Permission: Authorized for public distribution with the StudioWire Device Collection. Attribution: Original StudioWire IO schematic based on Blackmagic Design connector documentation."
+    }
+  },
+  "regions": [
+    {
+      "image": "socket-map",
+      "layout": "converter",
+      "group": "sdi-out",
+      "index": 1,
+      "x": 0.2793589743589744,
+      "y": 0.34816410256410246,
+      "width": 0.0883,
+      "height": 0.1147
+    },
+    {
+      "image": "socket-map",
+      "layout": "converter",
+      "group": "sdi-out",
+      "index": 2,
+      "x": 0.275,
+      "y": 0.5804641025641026,
+      "width": 0.0883,
+      "height": 0.1147
+    },
+    {
+      "image": "socket-map",
+      "layout": "converter",
+      "group": "usb",
+      "index": 1,
+      "x": 0.6256529914529912,
+      "y": 0.3544000000000002,
+      "width": 0.0833,
+      "height": 0.0971
+    },
+    {
+      "image": "socket-map",
+      "layout": "converter",
+      "group": "hdmi-in",
+      "index": 1,
+      "x": 0.6164529914529915,
+      "y": 0.5863641025641024,
+      "width": 0.0958,
+      "height": 0.1029
+    }
+  ]
+}
