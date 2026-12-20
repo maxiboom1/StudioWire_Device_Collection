@@ -1,4 +1,4 @@
-name: Validate collection drafts
+name: Validate StudioWire collection
 
 on:
   pull_request:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  draft-checks:
+  source-checks:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -17,7 +17,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Check schemas and backward compatibility
+      - name: Check source, permissions metadata and immutable history
         shell: pwsh
         env:
           BASE_COMMIT: ${{ github.event.pull_request.base.sha || github.event.before }}
