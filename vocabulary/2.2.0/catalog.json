@@ -1,0 +1,293 @@
+{
+  "catalogVersion": "2.2.0",
+  "categories": {
+    "video": {
+      "name": "Video",
+      "aliases": [],
+      "color": "#2563EB"
+    },
+    "audio": {
+      "name": "Audio",
+      "aliases": [],
+      "color": "#DC2626"
+    },
+    "network": {
+      "name": "Network",
+      "aliases": [],
+      "color": "#059669"
+    },
+    "reference": {
+      "name": "Reference",
+      "aliases": [],
+      "color": "#7C3AED"
+    },
+    "rf": {
+      "name": "RF",
+      "aliases": [],
+      "color": "#D97706"
+    },
+    "control": {
+      "name": "Control",
+      "aliases": [],
+      "color": "#475569"
+    },
+    "av": {
+      "name": "AV",
+      "aliases": [],
+      "color": "#2563EB"
+    },
+    "fiber-hybrid": {
+      "name": "FIBER HYBRID",
+      "aliases": [],
+      "color": "#006E72"
+    }
+  },
+  "frameFamilies": {
+    "lynx": {
+      "name": "LYNX",
+      "aliases": []
+    },
+    "yellobrik": {
+      "name": "LYNX yellobrik",
+      "aliases": []
+    },
+    "calrec": {
+      "name": "Calrec modular I/O",
+      "aliases": []
+    },
+    "opengear": {
+      "name": "openGear",
+      "aliases": []
+    },
+    "evertz": {
+      "name": "Evertz",
+      "aliases": []
+    },
+    "generic": {
+      "name": "Generic",
+      "aliases": []
+    },
+    "provideoinstruments": {
+      "name": "ProVideoInstruments",
+      "aliases": [
+        "Infinium"
+      ]
+    },
+    "evertz-500fr": {
+      "name": "Evertz 500FR",
+      "aliases": []
+    },
+    "evertz-7800fr": {
+      "name": "Evertz 7800FR",
+      "aliases": []
+    }
+  },
+  "connectors": {
+    "bnc": {
+      "name": "BNC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "reference",
+        "audio",
+        "rf"
+      ]
+    },
+    "micro-bnc": {
+      "name": "Micro BNC",
+      "aliases": [],
+      "categories": [
+        "video"
+      ]
+    },
+    "hd-bnc": {
+      "name": "HD-BNC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "reference",
+        "audio"
+      ]
+    },
+    "hdmi": {
+      "name": "HDMI",
+      "aliases": [],
+      "categories": [
+        "video"
+      ]
+    },
+    "dvi": {
+      "name": "DVI",
+      "aliases": [],
+      "categories": [
+        "av"
+      ]
+    },
+    "rca": {
+      "name": "RCA",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ]
+    },
+    "xlr": {
+      "name": "XLR",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ]
+    },
+    "screw-3": {
+      "name": "3-pin screw terminal",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ]
+    },
+    "rj45": {
+      "name": "RJ45",
+      "aliases": [
+        "RJ-45"
+      ],
+      "categories": [
+        "network",
+        "control",
+        "audio"
+      ],
+      "contactCount": 8
+    },
+    "ethercon": {
+      "name": "etherCON",
+      "aliases": [],
+      "categories": [
+        "network"
+      ]
+    },
+    "usb-mini-b": {
+      "name": "USB Mini-B",
+      "aliases": [],
+      "categories": [
+        "control"
+      ]
+    },
+    "usb-a": {
+      "name": "USB-A",
+      "aliases": [],
+      "categories": [
+        "control"
+      ]
+    },
+    "usb-c": {
+      "name": "USB-C",
+      "aliases": [
+        "USB Type-C",
+        "USB-Type C",
+        "USB Type C"
+      ],
+      "categories": [
+        "control",
+        "video"
+      ]
+    },
+    "usb-micro-b": {
+      "name": "USB Micro-B",
+      "aliases": [],
+      "categories": [
+        "control"
+      ]
+    },
+    "lemo-4": {
+      "name": "LEMO 4-pin",
+      "aliases": [],
+      "categories": [
+        "control"
+      ]
+    },
+    "fiber": {
+      "name": "Fiber",
+      "aliases": [
+        "Unspecified fiber"
+      ],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "db9": {
+      "name": "DB9",
+      "aliases": [
+        "DB-9"
+      ],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 9
+    },
+    "db15": {
+      "name": "DB15",
+      "aliases": [
+        "DB-15"
+      ],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 15
+    },
+    "db25": {
+      "name": "DB25",
+      "aliases": [
+        "DB-25"
+      ],
+      "categories": [
+        "audio",
+        "control"
+      ],
+      "contactCount": 25
+    },
+    "db37": {
+      "name": "DB37",
+      "aliases": [
+        "DB-37"
+      ],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 37
+    },
+    "lc": {
+      "name": "LC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "fc": {
+      "name": "FC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "sc": {
+      "name": "SC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "lemo-3k": {
+      "name": "LEMO 3K",
+      "aliases": [],
+      "categories": [
+        "fiber-hybrid"
+      ]
+    }
+  }
+}
