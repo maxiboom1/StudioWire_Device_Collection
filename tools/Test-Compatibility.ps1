@@ -43,7 +43,7 @@ Assert-RejectedChange 'minor version increment' {
     $v.connectors.hdmi.aliases += 'Extra test alias'
 }
 $row = @{ id='line'; category='audio'; connector='db25'; connectionMode='breakout'; channels=@('output') * 8 }
-Assert-Interface $row $Baseline
+if ((Assert-Interface $row $Baseline) -ne 8) { throw "Wrong flat width" }
 foreach ($width in 8,26) {
     $row.connectionMode = if ($width -eq 8) { 'direct' } else { 'breakout' }
     $row.channels = @('output') * $width

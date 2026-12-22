@@ -1,0 +1,102 @@
+{
+  "protocolVersion": "2.0.0",
+  "catalogVersion": "2.0.0",
+  "entryId": "example",
+  "revision": 1,
+  "manufacturer": "Sample Engineering",
+  "name": "Adapter",
+  "subName": "AD",
+  "category": "video",
+  "hardwareRevision": "A",
+  "product": "https://example.org/test",
+  "roots": [
+    "base"
+  ],
+  "profiles": {
+    "base": {
+      "kind": "device",
+      "layout": "base",
+      "model": "Adapter",
+      "sources": [
+        "manual"
+      ],
+      "rackSizeRu": 1
+    },
+    "card": {
+      "kind": "module",
+      "layout": "card",
+      "model": "Card",
+      "sources": [
+        "manual"
+      ]
+    }
+  },
+  "layouts": {
+    "base": {
+      "sources": [
+        "manual"
+      ],
+      "io": [],
+      "positions": [
+        {
+          "name": "Bay",
+          "keys": [
+            "1",
+            "2"
+          ],
+          "menu": "expansion"
+        }
+      ]
+    },
+    "card": {
+      "sources": [
+        "manual"
+      ],
+      "positions": [],
+      "io": [
+        {
+          "id": "in",
+          "category": "video",
+          "name": "IN",
+          "functions": [
+            "Input"
+          ],
+          "connectionMode": "direct",
+          "channels": [
+            "input"
+          ],
+          "quantity": 2,
+          "connector": "bnc",
+          "pattern": "{I/O NAME}-{00}"
+        }
+      ]
+    }
+  },
+  "menus": {
+    "expansion": {
+      "kind": "slot",
+      "family": "Test",
+      "sources": [
+        "manual"
+      ],
+      "options": [
+        "card"
+      ]
+    }
+  },
+  "sources": {
+    "manual": {
+      "url": "https://example.org/test",
+      "accessed": "2026-12-16",
+      "section": "Sample",
+      "revision": null
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Synthetic approval test"
+    ],
+    "openQuestions": []
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "protocolVersion": "2.1.0",
+  "catalogVersion": "2.0.0",
+  "entryId": "test-production",
+  "revision": 1,
+  "manufacturer": "Sample Engineering",
+  "name": "Production",
+  "subName": "PROD",
+  "category": "video",
+  "hardwareRevision": "A",
+  "product": "https://example.org/test",
+  "roots": [
+    "base"
+  ],
+  "profiles": {
+    "base": {
+      "kind": "device",
+      "layout": "base",
+      "model": "Production",
+      "sources": [
+        "manual"
+      ],
+      "rackSizeRu": 1
+    },
+    "card": {
+      "kind": "module",
+      "layout": "card",
+      "model": "Card",
+      "sources": [
+        "manual"
+      ]
+    }
+  },
+  "layouts": {
+    "base": {
+      "sources": [
+        "manual"
+      ],
+      "io": [
+        {
+          "id": "production",
+          "name": "Production",
+          "connector": "db25",
+          "connectionMode": "breakout",
+          "quantity": 1,
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Audio and controls"
+          ],
+          "subIoGroups": [
+            {
+              "id": "audio",
+              "name": "Audio",
+              "category": "audio",
+              "channels": [
+                "output",
+                "output",
+                "output",
+                "output"
+              ]
+            },
+            {
+              "id": "gpio",
+              "name": "GPIO",
+              "category": "control",
+              "channels": [
+                "input",
+                "input",
+                "input",
+                "input"
+              ]
+            }
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "name": "Bay",
+          "keys": [
+            "1",
+            "2"
+          ],
+          "menu": "expansion"
+        }
+      ]
+    },
+    "card": {
+      "sources": [
+        "manual"
+      ],
+      "positions": [],
+      "io": [
+        {
+          "id": "production",
+          "name": "Production",
+          "connector": "db25",
+          "connectionMode": "breakout",
+          "quantity": 2,
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Audio and controls"
+          ],
+          "subIoGroups": [
+            {
+              "id": "audio",
+              "name": "Audio",
+              "category": "audio",
+              "channels": [
+                "output",
+                "output",
+                "output",
+                "output"
+              ]
+            },
+            {
+              "id": "gpio",
+              "name": "GPIO",
+              "category": "control",
+              "channels": [
+                "input",
+                "input",
+                "input",
+                "input"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "menus": {
+    "expansion": {
+      "kind": "slot",
+      "family": "Test",
+      "sources": [
+        "manual"
+      ],
+      "options": [
+        "card"
+      ]
+    }
+  },
+  "sources": {
+    "manual": {
+      "url": "https://example.org/test",
+      "accessed": "2026-12-16",
+      "section": "Sample",
+      "revision": null
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Synthetic approval test"
+    ],
+    "openQuestions": []
+  }
+}

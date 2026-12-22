@@ -1,0 +1,12 @@
+{
+  "2.0.0": {
+    "catalog.schema.json": "18ce424b3a6cab8dd78fdb57b5c63a22b2aea31ae0efbafd05b4a26c58cc24da",
+    "collection.schema.json": "3dc344baf0903349ac0012b8bcb9a6a9e3878fed18250f0b4ec30408c636c46f",
+    "README.md": "1b9e985e284b4da58d7e661e3eaf389035ebf2f075dd86634e3291ceb5e58cd4"
+  },
+  "2.1.0": {
+    "catalog.schema.json": "1e65d9cd5c9cf8756cc849bb6cb56a13b757595567fb213db720c03750b159bc",
+    "collection.schema.json": "aeda8488c3f1236c0cfeea8f68ba8cfee65e0dc5bd2f011fc4131a51da516b4d",
+    "README.md": "6396642be15a059866303b9370a8a28c7ecd4c8430ce6405ea312540ab4d0b05"
+  }
+}
