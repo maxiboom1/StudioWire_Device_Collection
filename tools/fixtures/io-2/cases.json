@@ -1,0 +1,13 @@
+[
+  {"target":"optional","value":true,"valid":true},
+  {"target":"optional","value":false,"valid":true},
+  {"target":"optional","omit":true,"valid":true},
+  {"target":"optional","value":null,"valid":false},
+  {"target":"optional","value":"false","valid":false},
+  {"target":"optional","value":1,"valid":false},
+  {"target":"optional","value":[],"valid":false},
+  {"target":"subIo","value":true,"valid":false},
+  {"target":"channel","value":true,"valid":false},
+  {"target":"layout","value":true,"valid":false},
+  {"target":"legacy","value":true,"valid":false}
+]

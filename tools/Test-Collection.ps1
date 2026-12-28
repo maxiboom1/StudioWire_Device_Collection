@@ -223,6 +223,18 @@ function Assert-Preset($Data, [string] $Json) {
     if (!(Test-Json -Json $Json -Schema $shape -ErrorAction SilentlyContinue)) {
         throw "Invalid Template schema for $($Data.entryId) on protocol $($Data.protocolVersion)"
     }
+    if ($Data.Contains('documentationLinks')) {
+        $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+        foreach ($link in $Data.documentationLinks) {
+            $address = $null
+            if ([string]::IsNullOrWhiteSpace($link.name) -or $link.name -match '[\p{Cc}\p{Zl}\p{Zp}]' -or
+                $link.url -cnotmatch '^https://' -or $link.url -match '[\s\\\p{Cc}]|^https://[^/?#]*@|%(?![\da-f]{2})' -or
+                ![Uri]::TryCreate($link.url,[UriKind]::Absolute,[ref]$address) -or !$address.Host -or $address.UserInfo -or
+                !$seen.Add($link.url)) {
+                throw "Invalid or repeated documentation link in $($Data.entryId)"
+            }
+        }
+    }
     Assert-Layouts $Data $catalog
 }
 
@@ -252,5 +264,7 @@ foreach ($file in $files) {
 if ($SelfTest) {
     & "$PSScriptRoot/Test-Compatibility.ps1" -Baseline $baseline
     & "$PSScriptRoot/Test-SubIo.ps1"
+    if ($schemas.ContainsKey('2.3.0')) { & "$PSScriptRoot/Test-Links.ps1" }
+    if ($schemas.ContainsKey('2.2.0')) { & "$PSScriptRoot/Test-Visibility.ps1" }
 }
 Write-Host 'Collection checks passed. No release was created.'

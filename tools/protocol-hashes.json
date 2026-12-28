@@ -8,5 +8,15 @@
     "catalog.schema.json": "1e65d9cd5c9cf8756cc849bb6cb56a13b757595567fb213db720c03750b159bc",
     "collection.schema.json": "aeda8488c3f1236c0cfeea8f68ba8cfee65e0dc5bd2f011fc4131a51da516b4d",
     "README.md": "6396642be15a059866303b9370a8a28c7ecd4c8430ce6405ea312540ab4d0b05"
+  },
+  "2.2.0": {
+    "catalog.schema.json": "2d9d55c421c6753d3aa4eef5877c609e177e3d7bd21ba736ea697dbfe889f016",
+    "collection.schema.json": "6ba97812ca31c4d0a1c048b086ec3852cbfb5bbf2e5e22b4da7998537795e36f",
+    "README.md": "27bf48841628e2e64bb63dc6682ef2b05f5af7b671ec6c28b0ee1b4a22738c51"
+  },
+  "2.3.0": {
+    "catalog.schema.json": "4146c49c8bdd27d44a14a014b166402e90d6a6a31934604fb62ce97db32640c1",
+    "collection.schema.json": "121b550f3acda326d206f696e3002d906397191c5253751dd5454d637d64213a",
+    "README.md": "846217f3de9109410f0cfd302d786737e6d2c4c9002a8aa1f323daaf1c6d48d7"
   }
 }

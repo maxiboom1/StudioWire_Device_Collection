@@ -1,0 +1,39 @@
+{
+  "protocolVersion": "2.2.0", "catalogVersion": "2.0.0", "entryId": "visibility-example", "revision": 1,
+  "manufacturer": "Example Systems", "name": "Mixed panel", "subName": "MIX", "category": "video",
+  "hardwareRevision": "A", "product": "https://example.org/panel", "roots": ["base"],
+  "profiles": {
+    "base": {"kind":"device","layout":"base","model":"Mixed panel","sources":["manual"],"rackSizeRu":1},
+    "card": {"kind":"module","layout":"card","model":"Option","sources":["manual"]}
+  },
+  "layouts": {
+    "base": {
+      "sources":["manual"], "positions":[{"name":"Bay","keys":["1","2"],"menu":"expansion"}],
+      "io": [
+        {"id":"mixed","name":"Production","connector":"db25","quantity":2,"connectionMode":"breakout",
+         "pattern":"{I/O NAME}-{00}","functions":["Mixed circuits"],"hiddenByDefault":true,
+         "subIoGroups":[
+           {"id":"program","name":"Program","category":"audio","channels":["output","output"]},
+           {"id":"gpio","name":"Tally","category":"control","channels":["input","input"]}
+         ]},
+        {"id":"flat","name":"Monitor","category":"audio","connector":"db25","quantity":1,
+         "connectionMode":"breakout","pattern":"{I/O NAME}-{00}","functions":["Monitor"],
+         "channels":["input","input"],"hiddenByDefault":true},
+        {"id":"direct","name":"Service","category":"video","connector":"bnc","quantity":1,
+         "connectionMode":"direct","pattern":"{I/O NAME}","functions":["Reference"],
+         "channels":["output"],"hiddenByDefault":true}
+      ]
+    },
+    "card": {
+      "sources":["manual"], "positions":[],
+      "io": [
+        {"id":"direct","name":"Service","category":"video","connector":"bnc","quantity":1,
+         "connectionMode":"direct","pattern":"{I/O NAME}","functions":["Optional"],
+         "channels":["input"],"hiddenByDefault":true}
+      ]
+    }
+  },
+  "menus": {"expansion":{"kind":"slot","family":"Test","sources":["manual"],"options":["card"]}},
+  "sources": {"manual":{"url":"https://example.org/test","accessed":"2026-12-16","section":"Sample","revision":null}},
+  "review": {"method":"documentation","checks":["Synthetic fixture only"],"openQuestions":[]}
+}
