@@ -1,0 +1,571 @@
+{
+  "catalogVersion": "2.3.0",
+  "categories": {
+    "video": {
+      "name": "Video",
+      "aliases": [],
+      "color": "#2563EB"
+    },
+    "audio": {
+      "name": "Audio",
+      "aliases": [],
+      "color": "#DC2626"
+    },
+    "network": {
+      "name": "Network",
+      "aliases": [],
+      "color": "#059669"
+    },
+    "reference": {
+      "name": "Reference",
+      "aliases": [],
+      "color": "#7C3AED"
+    },
+    "rf": {
+      "name": "RF",
+      "aliases": [],
+      "color": "#D97706"
+    },
+    "control": {
+      "name": "Control",
+      "aliases": [],
+      "color": "#475569"
+    },
+    "av": {
+      "name": "AV",
+      "aliases": [],
+      "color": "#2563EB"
+    },
+    "fiber-hybrid": {
+      "name": "FIBER HYBRID",
+      "aliases": [],
+      "color": "#006E72"
+    }
+  },
+  "frameFamilies": {
+    "lynx": {
+      "name": "LYNX",
+      "aliases": []
+    },
+    "yellobrik": {
+      "name": "LYNX yellobrik",
+      "aliases": []
+    },
+    "calrec": {
+      "name": "Calrec modular I/O",
+      "aliases": []
+    },
+    "opengear": {
+      "name": "openGear",
+      "aliases": []
+    },
+    "evertz": {
+      "name": "Evertz",
+      "aliases": []
+    },
+    "generic": {
+      "name": "Generic",
+      "aliases": []
+    },
+    "provideoinstruments": {
+      "name": "ProVideoInstruments",
+      "aliases": [
+        "Infinium"
+      ]
+    },
+    "evertz-500fr": {
+      "name": "Evertz 500FR",
+      "aliases": []
+    },
+    "evertz-7800fr": {
+      "name": "Evertz 7800FR",
+      "aliases": []
+    },
+    "lynx-series-5000": {
+      "name": "LYNX Technik Series 5000",
+      "aliases": []
+    },
+    "riedel": {
+      "name": "Riedel",
+      "aliases": []
+    }
+  },
+  "connectors": {
+    "bnc": {
+      "name": "BNC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "reference",
+        "audio",
+        "rf"
+      ]
+    },
+    "micro-bnc": {
+      "name": "Micro BNC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "reference",
+        "audio"
+      ]
+    },
+    "hd-bnc": {
+      "name": "HD-BNC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "reference",
+        "audio"
+      ]
+    },
+    "hdmi": {
+      "name": "HDMI",
+      "aliases": [],
+      "categories": [
+        "video",
+        "av"
+      ]
+    },
+    "dvi": {
+      "name": "DVI",
+      "aliases": [],
+      "categories": [
+        "av",
+        "video"
+      ]
+    },
+    "rca": {
+      "name": "RCA",
+      "aliases": [],
+      "categories": [
+        "audio",
+        "av",
+        "video"
+      ]
+    },
+    "xlr": {
+      "name": "XLR",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ]
+    },
+    "screw-3": {
+      "name": "3-pin screw terminal",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ]
+    },
+    "rj45": {
+      "name": "RJ45",
+      "aliases": [
+        "RJ-45"
+      ],
+      "categories": [
+        "network",
+        "control",
+        "audio",
+        "av"
+      ],
+      "contactCount": 8
+    },
+    "ethercon": {
+      "name": "etherCON",
+      "aliases": [],
+      "categories": [
+        "network"
+      ]
+    },
+    "usb-mini-b": {
+      "name": "USB Mini-B",
+      "aliases": [],
+      "categories": [
+        "control"
+      ]
+    },
+    "usb-a": {
+      "name": "USB-A",
+      "aliases": [],
+      "categories": [
+        "control",
+        "audio"
+      ]
+    },
+    "usb-c": {
+      "name": "USB-C",
+      "aliases": [
+        "USB Type-C",
+        "USB-Type C",
+        "USB Type C"
+      ],
+      "categories": [
+        "control",
+        "video",
+        "audio",
+        "av"
+      ]
+    },
+    "usb-micro-b": {
+      "name": "USB Micro-B",
+      "aliases": [],
+      "categories": [
+        "control"
+      ]
+    },
+    "lemo-4": {
+      "name": "LEMO 4-pin",
+      "aliases": [],
+      "categories": [
+        "control",
+        "reference"
+      ]
+    },
+    "fiber": {
+      "name": "Fiber",
+      "aliases": [
+        "Unspecified fiber"
+      ],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "db9": {
+      "name": "DB9",
+      "aliases": [
+        "DB-9"
+      ],
+      "categories": [
+        "control",
+        "audio"
+      ],
+      "contactCount": 9
+    },
+    "db15": {
+      "name": "DB15",
+      "aliases": [
+        "DB-15"
+      ],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 15
+    },
+    "db25": {
+      "name": "DB25",
+      "aliases": [
+        "DB-25"
+      ],
+      "categories": [
+        "audio",
+        "control"
+      ],
+      "contactCount": 25
+    },
+    "db37": {
+      "name": "DB37",
+      "aliases": [
+        "DB-37"
+      ],
+      "categories": [
+        "control",
+        "audio"
+      ],
+      "contactCount": 37
+    },
+    "lc": {
+      "name": "LC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "fc": {
+      "name": "FC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "sc": {
+      "name": "SC",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "lemo-3k": {
+      "name": "LEMO 3K",
+      "aliases": [],
+      "categories": [
+        "fiber-hybrid"
+      ]
+    },
+    "din-1-0-2-3": {
+      "name": "DIN 1.0/2.3",
+      "aliases": [],
+      "categories": [
+        "video",
+        "reference",
+        "audio",
+        "rf"
+      ]
+    },
+    "hdmi-mini-c": {
+      "name": "Mini HDMI (Type C)",
+      "aliases": [],
+      "categories": [
+        "av",
+        "video"
+      ]
+    },
+    "hdmi-micro-d": {
+      "name": "Micro HDMI (Type D)",
+      "aliases": [],
+      "categories": [
+        "av",
+        "video"
+      ]
+    },
+    "displayport": {
+      "name": "DisplayPort",
+      "aliases": [],
+      "categories": [
+        "av",
+        "video"
+      ]
+    },
+    "displayport-mini": {
+      "name": "Mini DisplayPort",
+      "aliases": [],
+      "categories": [
+        "av",
+        "video"
+      ]
+    },
+    "xlr-3": {
+      "name": "XLR 3-pin",
+      "aliases": [],
+      "categories": [
+        "audio",
+        "reference"
+      ],
+      "contactCount": 3
+    },
+    "xlr-4": {
+      "name": "XLR 4-pin",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "contactCount": 4
+    },
+    "xlr-5": {
+      "name": "XLR 5-pin",
+      "aliases": [],
+      "categories": [
+        "audio",
+        "control"
+      ],
+      "contactCount": 5
+    },
+    "mini-xlr-3-ta3": {
+      "name": "Mini XLR 3-pin (TA3)",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "contactCount": 3
+    },
+    "mini-xlr-4-ta4": {
+      "name": "Mini XLR 4-pin (TA4)",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "contactCount": 4
+    },
+    "speakon-2": {
+      "name": "speakON 2-pole",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "contactCount": 2
+    },
+    "jack-635-ts": {
+      "name": "6.35 mm TS",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "contactCount": 2
+    },
+    "jack-635-trs": {
+      "name": "6.35 mm TRS",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "contactCount": 3
+    },
+    "jack-35-ts": {
+      "name": "3.5 mm TS",
+      "aliases": [],
+      "categories": [
+        "audio",
+        "control"
+      ],
+      "contactCount": 2
+    },
+    "jack-35-trs": {
+      "name": "3.5 mm TRS",
+      "aliases": [],
+      "categories": [
+        "audio",
+        "control",
+        "reference"
+      ],
+      "contactCount": 3
+    },
+    "db15-2-row": {
+      "name": "DB15 (2 rows)",
+      "aliases": [],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 15
+    },
+    "db15-3-row": {
+      "name": "DB15 (3 rows)",
+      "aliases": [],
+      "categories": [
+        "control",
+        "av",
+        "video"
+      ],
+      "contactCount": 15
+    },
+    "dd-50": {
+      "name": "DD-50",
+      "aliases": [],
+      "categories": [
+        "control",
+        "audio"
+      ],
+      "contactCount": 50
+    },
+    "euroblock": {
+      "name": "Euroblock (generic)",
+      "aliases": [],
+      "categories": [
+        "control",
+        "audio"
+      ]
+    },
+    "usb-b": {
+      "name": "USB-B",
+      "aliases": [],
+      "categories": [
+        "control",
+        "audio"
+      ]
+    },
+    "st-fiber": {
+      "name": "ST (fiber)",
+      "aliases": [],
+      "categories": [
+        "video",
+        "network",
+        "audio"
+      ]
+    },
+    "mpo-standard-key": {
+      "name": "MPO (standard key)",
+      "aliases": [],
+      "categories": [
+        "network",
+        "video",
+        "audio"
+      ]
+    },
+    "f-type": {
+      "name": "F-type",
+      "aliases": [],
+      "categories": [
+        "rf"
+      ]
+    },
+    "sma": {
+      "name": "SMA",
+      "aliases": [],
+      "categories": [
+        "rf"
+      ]
+    },
+    "tnc": {
+      "name": "TNC",
+      "aliases": [],
+      "categories": [
+        "rf"
+      ]
+    },
+    "fischer-1051-triax": {
+      "name": "Fischer 1051 triax",
+      "aliases": [],
+      "categories": [
+        "video",
+        "control"
+      ]
+    },
+    "hirose-hr10a-7-4": {
+      "name": "Hirose HR10A size 7, 4-pin",
+      "aliases": [],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 4
+    },
+    "hirose-hr10a-10-12": {
+      "name": "Hirose HR10A size 10, 12-pin",
+      "aliases": [],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 12
+    },
+    "sony-remote-8": {
+      "name": "Sony REMOTE 8-pin",
+      "aliases": [],
+      "categories": [
+        "control"
+      ],
+      "contactCount": 8
+    },
+    "smpte-st-304": {
+      "name": "SMPTE ST 304",
+      "aliases": [],
+      "categories": [
+        "fiber-hybrid"
+      ]
+    },
+    "lemo-5": {
+      "name": "LEMO 5-pin",
+      "aliases": [],
+      "categories": [
+        "reference",
+        "control"
+      ],
+      "contactCount": 5
+    }
+  }
+}
