@@ -1,0 +1,179 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-jb5837",
+  "revision": 1,
+  "manufacturer": "Calrec Audio",
+  "name": "JB5837 - 4 unbalanced AES3 outputs",
+  "subName": "JB5837",
+  "category": "audio",
+  "hardwareRevision": "JB5837 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=30",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "JB5837",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 1
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "aes-out",
+          "name": "AES3 OUT",
+          "legend": "AES3 OUT 1–4",
+          "connector": "bnc",
+          "category": "audio",
+          "channels": [
+            "output"
+          ],
+          "quantity": 4,
+          "functions": [
+            "BNC jack, 75 ohm unbalanced AES3"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=96",
+      "section": "Hydra2 Installation Manual p. 96, JB5837 front panel and specification",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=30",
+      "section": "Hydra2 I/O Product Guide p. 30, JB5837 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, JB5837 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 1 slot. Host hardware and project wiring excluded.",
+      "One AES3 circuit per connector. Each circuit transports two audio channels.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "JB5837 · Panel and specification (p. 96)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=96"
+    },
+    {
+      "name": "JB5837 · Product guide and photograph (p. 30)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=30"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "3517c4df324606c20adb2a4218f9b0aa19d382d9e9161a00d95ab7cfa848843e",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-out",
+      "index": 1,
+      "x": 0.48125,
+      "y": 0.24705882,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-out",
+      "index": 2,
+      "x": 0.48125,
+      "y": 0.38897059,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-out",
+      "index": 3,
+      "x": 0.48125,
+      "y": 0.5375,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-out",
+      "index": 4,
+      "x": 0.48125,
+      "y": 0.67867647,
+      "width": 0.03916667,
+      "height": 0.06911765
+    }
+  ]
+}

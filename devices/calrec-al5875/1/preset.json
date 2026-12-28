@@ -1,0 +1,284 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-al5875",
+  "revision": 1,
+  "manufacturer": "Calrec Audio",
+  "name": "AL5875 - 1 mic/line input and 3 splits",
+  "subName": "AL5875",
+  "category": "audio",
+  "hardwareRevision": "AL5875 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=87",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "AL5875",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 2
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "mic-in",
+          "name": "Mic/line IN",
+          "legend": "IN",
+          "connector": "xlr-3",
+          "category": "audio",
+          "channels": [
+            "input"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Female XLR-3, balanced microphone or line input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        },
+        {
+          "id": "split",
+          "name": "Split OUT",
+          "legend": "SPLIT 1–3",
+          "connector": "xlr-3",
+          "category": "audio",
+          "channels": [
+            "output"
+          ],
+          "quantity": 3,
+          "functions": [
+            "Male XLR-3, local pre-gain split of the single input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=87",
+      "section": "Hydra2 Installation Manual p. 87, AL5875 front panel and specification and wiring information",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, AL5875 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 2 slots. Host hardware and project wiring excluded.",
+      "Local splits remain active while the frame is powered. All three outputs follow the input at the top.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "AL5875 · Panel and pinout (p. 87)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=87"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "pinouts": [
+    {
+      "layout": "card",
+      "group": "mic-in",
+      "index": 1,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "split",
+      "index": 1,
+      "connector": "xlr-3",
+      "view": "Connector side of device male XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "split",
+      "index": 2,
+      "connector": "xlr-3",
+      "view": "Connector side of device male XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "split",
+      "index": 3,
+      "connector": "xlr-3",
+      "view": "Connector side of device male XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "d87fa0c378b20e30a41da8cb090ed0105ca5c2fb44e7536f63d715bbc5ba2606",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "mic-in",
+      "index": 1,
+      "x": 0.45666667,
+      "y": 0.26544118,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "split",
+      "index": 1,
+      "x": 0.45666667,
+      "y": 0.38602941,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "split",
+      "index": 2,
+      "x": 0.45666667,
+      "y": 0.50882353,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "split",
+      "index": 3,
+      "x": 0.45666667,
+      "y": 0.63897059,
+      "width": 0.06333333,
+      "height": 0.11176471
+    }
+  ]
+}
