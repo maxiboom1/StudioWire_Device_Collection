@@ -1,0 +1,312 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-ad5838",
+  "revision": 1,
+  "manufacturer": "Calrec Audio",
+  "name": "AD5838 - 8 line inputs",
+  "subName": "AD5838",
+  "category": "audio",
+  "hardwareRevision": "AD5838 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=18",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "AD5838",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 1
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "line-in",
+          "name": "Line IN",
+          "legend": "LINE IN / 8 IN ANALOG",
+          "connector": "db37",
+          "category": "audio",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input",
+            "input",
+            "input",
+            "input",
+            "input"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Balanced analogue line inputs on female DB37"
+          ],
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ],
+          "channelNames": [
+            "Line IN 1",
+            "Line IN 2",
+            "Line IN 3",
+            "Line IN 4",
+            "Line IN 5",
+            "Line IN 6",
+            "Line IN 7",
+            "Line IN 8"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=82",
+      "section": "Hydra2 Installation Manual p. 82, AD5838 front panel and specification and wiring information",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=18",
+      "section": "Hydra2 I/O Product Guide p. 18, AD5838 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, AD5838 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 1 slot. Host hardware and project wiring excluded.",
+      "One balanced line circuit per input. The signal LEDs add no ports.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "AD5838 · Panel and pinout (p. 82)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=82"
+    },
+    {
+      "name": "AD5838 · Product guide and photograph (p. 18)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=18"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "pinouts": [
+    {
+      "layout": "card",
+      "group": "line-in",
+      "index": 1,
+      "connector": "db37",
+      "view": "Wiring side of mating male DB37 cable connector, documented pins only",
+      "contacts": [
+        {
+          "number": "2",
+          "assignment": "IN 1 ground",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "IN 1 -",
+          "source": "manual"
+        },
+        {
+          "number": "4",
+          "assignment": "IN 2 ground",
+          "source": "manual"
+        },
+        {
+          "number": "5",
+          "assignment": "IN 2 -",
+          "source": "manual"
+        },
+        {
+          "number": "6",
+          "assignment": "IN 3 ground",
+          "source": "manual"
+        },
+        {
+          "number": "7",
+          "assignment": "IN 3 -",
+          "source": "manual"
+        },
+        {
+          "number": "8",
+          "assignment": "IN 4 ground",
+          "source": "manual"
+        },
+        {
+          "number": "9",
+          "assignment": "IN 4 -",
+          "source": "manual"
+        },
+        {
+          "number": "10",
+          "assignment": "IN 5 ground",
+          "source": "manual"
+        },
+        {
+          "number": "11",
+          "assignment": "IN 5 -",
+          "source": "manual"
+        },
+        {
+          "number": "12",
+          "assignment": "IN 6 ground",
+          "source": "manual"
+        },
+        {
+          "number": "13",
+          "assignment": "IN 6 -",
+          "source": "manual"
+        },
+        {
+          "number": "14",
+          "assignment": "IN 7 ground",
+          "source": "manual"
+        },
+        {
+          "number": "15",
+          "assignment": "IN 7 -",
+          "source": "manual"
+        },
+        {
+          "number": "16",
+          "assignment": "IN 8 ground",
+          "source": "manual"
+        },
+        {
+          "number": "17",
+          "assignment": "IN 8 -",
+          "source": "manual"
+        },
+        {
+          "number": "18",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "20",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "21",
+          "assignment": "IN 1 +",
+          "source": "manual"
+        },
+        {
+          "number": "23",
+          "assignment": "IN 2 +",
+          "source": "manual"
+        },
+        {
+          "number": "25",
+          "assignment": "IN 3 +",
+          "source": "manual"
+        },
+        {
+          "number": "27",
+          "assignment": "IN 4 +",
+          "source": "manual"
+        },
+        {
+          "number": "29",
+          "assignment": "IN 5 +",
+          "source": "manual"
+        },
+        {
+          "number": "31",
+          "assignment": "IN 6 +",
+          "source": "manual"
+        },
+        {
+          "number": "33",
+          "assignment": "IN 7 +",
+          "source": "manual"
+        },
+        {
+          "number": "35",
+          "assignment": "IN 8 +",
+          "source": "manual"
+        },
+        {
+          "number": "36",
+          "assignment": "Ground",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "014fbd9f1aa19b1942e6455be38b2f1c4d1a65087a2bd05107cb2016f0dd2ff6",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "line-in",
+      "index": 1,
+      "x": 0.48958333,
+      "y": 0.36617647,
+      "width": 0.0225,
+      "height": 0.27794118
+    }
+  ]
+}
