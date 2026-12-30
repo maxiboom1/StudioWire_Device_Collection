@@ -1,0 +1,1123 @@
+{
+  "protocolVersion": "2.0.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "junger-audio-aixpressor",
+  "revision": 1,
+  "manufacturer": "Jünger Audio",
+  "name": "AIXpressor",
+  "subName": "flexAI audio processor",
+  "category": "audio",
+  "hardwareRevision": "1RU AIXpressor with four interface slots and two SFP cages. Chassis revision unspecified.",
+  "product": "https://www.junger-audio.com/en/products/flexai/aixpressor",
+  "roots": [
+    "aixpressor"
+  ],
+  "profiles": {
+    "aixpressor": {
+      "kind": "device",
+      "model": "AIXpressor",
+      "layout": "onboard",
+      "sources": [
+        "product",
+        "install",
+        "overview",
+        "aes-mode",
+        "line-mode",
+        "db25"
+      ],
+      "rackSizeRu": 1
+    },
+    "mic": {
+      "kind": "module",
+      "model": "O_AIX_4MIC_a",
+      "layout": "mic",
+      "sources": [
+        "mic",
+        "mic-face",
+        "overview"
+      ],
+      "variant": "Mic/line · 4 in"
+    },
+    "line": {
+      "kind": "module",
+      "model": "O_DAP_ADDA_a",
+      "layout": "line",
+      "sources": [
+        "line",
+        "line-face",
+        "overview"
+      ],
+      "variant": "Analog · 4 in / 4 out"
+    },
+    "out": {
+      "kind": "module",
+      "model": "O_DAP_8DA_a",
+      "layout": "out",
+      "sources": [
+        "out",
+        "out-face",
+        "overview"
+      ],
+      "variant": "Analog · 8 out"
+    },
+    "digital": {
+      "kind": "module",
+      "model": "O_DAP_AES_a",
+      "layout": "digital",
+      "sources": [
+        "digital",
+        "digital-face",
+        "overview"
+      ],
+      "variant": "AES3 · 4 in / 4 out pairs"
+    },
+    "dante": {
+      "kind": "module",
+      "model": "O_DAP_Dante_a",
+      "layout": "dante",
+      "sources": [
+        "dante",
+        "panel"
+      ],
+      "variant": "Dante · 2 ports"
+    },
+    "sdi-v1": {
+      "kind": "module",
+      "model": "O_DAP_SDI_a",
+      "layout": "sdi",
+      "sources": [
+        "sdi-v1",
+        "sdi-face"
+      ],
+      "variant": "3G SDI v1"
+    },
+    "sdi-v2": {
+      "kind": "module",
+      "model": "O_DAP_SDI_b",
+      "layout": "sdi",
+      "sources": [
+        "sdi-v2",
+        "sdi-face"
+      ],
+      "variant": "3G SDI v2"
+    },
+    "coax": {
+      "kind": "module",
+      "model": "O_DAP_MB_a",
+      "layout": "coax",
+      "sources": [
+        "coax",
+        "coax-face",
+        "product"
+      ],
+      "variant": "MADI · coax"
+    }
+  },
+  "layouts": {
+    "onboard": {
+      "io": [
+        {
+          "id": "front-usb",
+          "name": "USB FRONT",
+          "connector": "usb-a",
+          "category": "control",
+          "quantity": 1,
+          "channels": [
+            "bidirectional"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "USB 3.0 host",
+            "Removable storage and service"
+          ],
+          "sources": [
+            "panel"
+          ]
+        },
+        {
+          "id": "phones",
+          "name": "PHONES",
+          "connector": "jack-635-trs",
+          "category": "audio",
+          "quantity": 1,
+          "channels": [
+            "output"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Stereo headphone monitoring"
+          ],
+          "sources": [
+            "panel"
+          ]
+        },
+        {
+          "id": "lan",
+          "name": "LAN",
+          "connector": "rj45",
+          "category": "network",
+          "quantity": 4,
+          "channels": [
+            "bidirectional"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME} {0}",
+          "functions": [
+            "Gigabit Ethernet",
+            "Management and AoIP",
+            "LAN 1 CTRL for initial setup",
+            "LAN 3 and 4 share a switch"
+          ],
+          "sources": [
+            "panel",
+            "network",
+            "general"
+          ]
+        },
+        {
+          "id": "rear-usb",
+          "name": "USB REAR",
+          "connector": "usb-a",
+          "category": "control",
+          "quantity": 1,
+          "channels": [
+            "bidirectional"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "USB 3.0 host"
+          ],
+          "sources": [
+            "panel"
+          ]
+        },
+        {
+          "id": "sync",
+          "name": "SYNC IN",
+          "connector": "bnc",
+          "category": "reference",
+          "quantity": 1,
+          "channels": [
+            "input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "75 ohm sync",
+            "Word clock, AES3/AES11, black burst or tri-level sync"
+          ],
+          "sources": [
+            "panel",
+            "general"
+          ]
+        },
+        {
+          "id": "aes",
+          "name": "AES I/O",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "functions": [
+            "AES3 stereo pairs",
+            "Female DB25"
+          ],
+          "sources": [
+            "db25",
+            "general",
+            "aes-mode"
+          ]
+        },
+        {
+          "id": "analog",
+          "name": "ANALOG I/O",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "functions": [
+            "Balanced analog audio",
+            "Female DB25"
+          ],
+          "sources": [
+            "db25",
+            "line-mode"
+          ]
+        },
+        {
+          "id": "line-out",
+          "name": "ANALOG OUT",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "output",
+            "output",
+            "output",
+            "output",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "channelNames": [
+            "OUT 1",
+            "OUT 2",
+            "OUT 3",
+            "OUT 4",
+            "OUT 5",
+            "OUT 6",
+            "OUT 7",
+            "OUT 8"
+          ],
+          "functions": [
+            "Dedicated balanced outputs 1–8",
+            "Female DB25"
+          ],
+          "sources": [
+            "db25",
+            "panel"
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "name": "Interface board",
+          "keys": [
+            "IF1"
+          ],
+          "menu": "if-board"
+        },
+        {
+          "name": "Interface board",
+          "keys": [
+            "IF2"
+          ],
+          "menu": "if-board"
+        },
+        {
+          "name": "Interface board",
+          "keys": [
+            "IF3"
+          ],
+          "menu": "if-board"
+        },
+        {
+          "name": "Interface board",
+          "keys": [
+            "IF4"
+          ],
+          "menu": "if-board"
+        },
+        {
+          "name": "MADI / tieLight SFP cages",
+          "keys": [
+            "SFP1",
+            "SFP2"
+          ],
+          "menu": "onboard-sfp"
+        }
+      ],
+      "sources": [
+        "panel",
+        "general",
+        "db25",
+        "product",
+        "telos",
+        "early",
+        "aes-mode",
+        "line-mode"
+      ]
+    },
+    "mic": {
+      "io": [
+        {
+          "id": "mic",
+          "name": "MIC / LINE IN",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input"
+          ],
+          "channelNames": [
+            "IN 1",
+            "IN 2",
+            "IN 3",
+            "IN 4"
+          ],
+          "functions": [
+            "Mic/line input ×4",
+            "Female DB25"
+          ],
+          "sources": [
+            "mic",
+            "mic-face"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "mic",
+        "mic-face"
+      ]
+    },
+    "line": {
+      "io": [
+        {
+          "id": "line",
+          "name": "ANALOG I/O",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "channelNames": [
+            "IN 1",
+            "IN 2",
+            "IN 3",
+            "IN 4",
+            "OUT 1",
+            "OUT 2",
+            "OUT 3",
+            "OUT 4"
+          ],
+          "functions": [
+            "Analog I/O 4×4",
+            "Female DB25"
+          ],
+          "sources": [
+            "line",
+            "line-face"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "line",
+        "line-face"
+      ]
+    },
+    "out": {
+      "io": [
+        {
+          "id": "out",
+          "name": "ANALOG OUT",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "output",
+            "output",
+            "output",
+            "output",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "channelNames": [
+            "OUT 1",
+            "OUT 2",
+            "OUT 3",
+            "OUT 4",
+            "OUT 5",
+            "OUT 6",
+            "OUT 7",
+            "OUT 8"
+          ],
+          "functions": [
+            "Analog output ×8",
+            "Female DB25"
+          ],
+          "sources": [
+            "out",
+            "out-face"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "out",
+        "out-face"
+      ]
+    },
+    "digital": {
+      "io": [
+        {
+          "id": "digital",
+          "name": "AES/EBU I/O",
+          "connector": "db25",
+          "category": "audio",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "channelNames": [
+            "AES3 IN pair 1",
+            "AES3 IN pair 2",
+            "AES3 IN pair 3",
+            "AES3 IN pair 4",
+            "AES3 OUT pair 1",
+            "AES3 OUT pair 2",
+            "AES3 OUT pair 3",
+            "AES3 OUT pair 4"
+          ],
+          "functions": [
+            "AES/EBU I/O · 4 pairs each way",
+            "Female DB25"
+          ],
+          "sources": [
+            "digital",
+            "digital-face"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "digital",
+        "digital-face"
+      ]
+    },
+    "coax": {
+      "io": [
+        {
+          "id": "in",
+          "name": "MADI IN",
+          "connector": "bnc",
+          "category": "audio",
+          "quantity": 1,
+          "channels": [
+            "input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "AES10 MADI"
+          ],
+          "sources": [
+            "coax",
+            "coax-face"
+          ]
+        },
+        {
+          "id": "out",
+          "name": "MADI OUT",
+          "connector": "bnc",
+          "category": "audio",
+          "quantity": 1,
+          "channels": [
+            "output"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "AES10 MADI"
+          ],
+          "sources": [
+            "coax",
+            "coax-face"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "coax",
+        "coax-face"
+      ]
+    },
+    "sdi": {
+      "io": [
+        {
+          "id": "in",
+          "name": "SDI IN",
+          "connector": "bnc",
+          "category": "video",
+          "quantity": 1,
+          "channels": [
+            "input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "3G/HD/SD SDI with embedded audio"
+          ],
+          "sources": [
+            "sdi-v1",
+            "sdi-v2",
+            "sdi-face"
+          ]
+        },
+        {
+          "id": "out",
+          "name": "SDI OUT",
+          "connector": "bnc",
+          "category": "video",
+          "quantity": 1,
+          "channels": [
+            "output"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "3G/HD/SD SDI with embedded audio"
+          ],
+          "sources": [
+            "sdi-v1",
+            "sdi-v2",
+            "sdi-face"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "sdi-v1",
+        "sdi-v2",
+        "sdi-face"
+      ]
+    },
+    "dante": {
+      "io": [
+        {
+          "id": "primary",
+          "name": "Dante PRI",
+          "connector": "rj45",
+          "category": "network",
+          "quantity": 1,
+          "channels": [
+            "bidirectional"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Dante primary",
+            "Redundant or switched"
+          ],
+          "sources": [
+            "dante",
+            "panel"
+          ]
+        },
+        {
+          "id": "secondary",
+          "name": "Dante SEC",
+          "connector": "rj45",
+          "category": "network",
+          "quantity": 1,
+          "channels": [
+            "bidirectional"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Dante secondary",
+            "Redundant or switched"
+          ],
+          "sources": [
+            "dante",
+            "panel"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "dante",
+        "panel"
+      ]
+    }
+  },
+  "menus": {
+    "if-board": {
+      "kind": "slot",
+      "family": "AIXpressor interface board",
+      "options": [
+        "mic",
+        "line",
+        "out",
+        "digital",
+        "dante",
+        "sdi-v1",
+        "sdi-v2",
+        "coax"
+      ],
+      "sources": [
+        "panel",
+        "general",
+        "overview",
+        "spec",
+        "product"
+      ]
+    },
+    "onboard-sfp": {
+      "kind": "sfp",
+      "family": "AIXpressor MADI / tieLight",
+      "options": [],
+      "sources": [
+        "panel",
+        "general"
+      ]
+    }
+  },
+  "sources": {
+    "product": {
+      "url": "https://www.junger-audio.com/en/products/flexai/aixpressor",
+      "section": "AIXpressor overview, front and backside photographs, Key Features and Related Products.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "manual": {
+      "url": "https://docs.junger.audio/books/flexai-hardware",
+      "section": "flexAI Hardware manual, AIXpressor Overview and Technical Data chapters.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "spec": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/chapter/aixpressor-technical-data",
+      "section": "AIXpressor technical specifications, DB-25 tables and option board pages.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "software-manual": {
+      "url": "https://docs.junger.audio/books/flexai-software",
+      "section": "flexAI Software manual, on-board interface settings.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "telos": {
+      "url": "https://blogs.telosalliance.com/professional-audio-processor-aixpressor",
+      "section": "Telos Alliance introduction, front and back photos and four-slot expansion description.",
+      "revision": "2022-07-21",
+      "accessed": "2026-12-29"
+    },
+    "early": {
+      "url": "https://www.junger-audio.com/uploads/brochure/5ac79481636d7379f51b0000/WOKS_prod_AIXpressor_A4_web.pdf#page=2",
+      "section": "AIXpressor brief, page 2, rear drawing. IF1 through IF4 blanking plates and connector geometry only.",
+      "revision": "2019-03-19 (PDF metadata)",
+      "accessed": "2026-12-28"
+    },
+    "overview": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/overview",
+      "section": "AIXpressor, Hardware and Audio I/O and Routing, including removable optics and expansion categories.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "install": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/physical-installation",
+      "section": "Physical Installation, rack format and power.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "panel": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/front-and-rear-panel",
+      "section": "Front Panel and Rear Panel photos and legends, USB and Service, Network, synchronization, onboard I/O and IF 1–4.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "general": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/general",
+      "section": "AES/EBU Inputs and Outputs, SFP types, Sync Input, Network Interfaces, USB, expansion slots and Physical.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "network": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/network-connections",
+      "section": "General Network Considerations, LAN 1 CTRL and browser access.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "db25": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/d-sub-db-25-pin-assignments",
+      "section": "AES I/O mode columns, Analog I/O mode columns and separate Analog Outputs table. Circuit identifiers only.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "aes-mode": {
+      "url": "https://docs.junger.audio/books/flexai-software/page/aes3",
+      "section": "AES3, I/O Mode and stereo pairs.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "line-mode": {
+      "url": "https://docs.junger.audio/books/flexai-software/page/analog",
+      "section": "Analog, I/O Mode control.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "mic": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-4-ch-microphone-inputs",
+      "section": "O_AIX_4MIC_a, Analog Inputs and DB-25 assignment.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "line": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-4-ch-analog-io",
+      "section": "O_DAP_ADDA_a, Audio, Analog Inputs and Outputs.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "out": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-8-ch-analog-out",
+      "section": "O_DAP_8DA_a, Analog Outputs.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "digital": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-aesebu-io",
+      "section": "O_DAP_AES_a, stereo pairs under Inputs, Outputs and DB-25 table.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "sdi-v1": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-sdi-io-v1",
+      "section": "O_DAP_SDI_a, Standards, BNC Input, BNC Output and Video Delay.",
+      "revision": "Updated 2026-11-13",
+      "accessed": "2026-12-29"
+    },
+    "sdi-v2": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-sdi-io-v2",
+      "section": "O_DAP_SDI_b, Standards, BNC Input, BNC Output, Video Delay and self-test LED location.",
+      "revision": "Updated 2026-11-13",
+      "accessed": "2026-12-29"
+    },
+    "dante": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-aoip-dante",
+      "section": "O_DAP_Dante_a, Inputs and Outputs, primary/secondary and switched or redundant operation.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "coax": {
+      "url": "https://docs.junger.audio/books/flexai-hardware/page/option-board-madi-io-bnc",
+      "section": "O_DAP_MB_a, BNC Input and BNC Output.",
+      "revision": "Updated 2026-09-04",
+      "accessed": "2026-12-29"
+    },
+    "mic-face": {
+      "url": "https://www.junger-audio.com/en/products/flexai/option-board-4ch-microphone-inputs",
+      "section": "Four-channel mic/line board, exposed female connector equipment view, first gallery photo.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "line-face": {
+      "url": "https://www.junger-audio.com/en/products/slim-line/option-board-4ch-analog-i-o",
+      "section": "Analog I/O equipment view, first gallery photo.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "out-face": {
+      "url": "https://www.junger-audio.com/en/products/slim-line/option-board-8ch-analog-out",
+      "section": "Analog Out equipment view, first gallery photo.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "digital-face": {
+      "url": "https://www.junger-audio.com/en/products/slim-line/option-board-8ch-aes-ebu-i-o",
+      "section": "AES/EBU I/O equipment view, first gallery photo.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "coax-face": {
+      "url": "https://www.junger-audio.com/en/products/slim-line/option-board-madi-i-o-bnc",
+      "section": "Coax MADI equipment view, first gallery photo.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    },
+    "sdi-face": {
+      "url": "https://www.junger-audio.com/en/products/slim-line/option-board-16ch-sdi-i-o-3g-hd-sd",
+      "section": "3G/HD/SD SDI equipment view, first gallery photo.",
+      "revision": null,
+      "accessed": "2026-12-29"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "ANALOG I/O defaults to four inputs and four outputs. AES I/O defaults to four input pairs and four output pairs. Adjust circuit directions in I/O to match the installed device. ANALOG OUT carries outputs 1 through 8.",
+      "IF1 through IF4 run left to right. All four start empty. Choose a board for each occupied slot independently.",
+      "Use this definition with empty SFP1 and SFP2 cages. No transceiver presets are included. Empty slots and cages add no ports.",
+      "Both USB-A hosts and the headphone jack are included. USB-B is marked unused. Power, reset, indicators, internal USB and jumpers are excluded.",
+      "Port labels identify cable circuits. Confirm pin polarity and AES3 termination separately before wiring."
+    ],
+    "openQuestions": []
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "front-usb",
+      "index": 1,
+      "x": 0.03759766,
+      "y": 0.43229167,
+      "width": 0.04980468,
+      "height": 0.04166666
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "phones",
+      "index": 1,
+      "x": 0.13183594,
+      "y": 0.42361111,
+      "width": 0.03320312,
+      "height": 0.05902778
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "lan",
+      "index": 1,
+      "x": 0.21679688,
+      "y": 0.40798611,
+      "width": 0.03320312,
+      "height": 0.04340278
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "lan",
+      "index": 2,
+      "x": 0.21679688,
+      "y": 0.45486111,
+      "width": 0.03320312,
+      "height": 0.04340278
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "lan",
+      "index": 3,
+      "x": 0.25390625,
+      "y": 0.40798611,
+      "width": 0.03320313,
+      "height": 0.04340278
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "lan",
+      "index": 4,
+      "x": 0.25390625,
+      "y": 0.45486111,
+      "width": 0.03320313,
+      "height": 0.04340278
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "rear-usb",
+      "index": 1,
+      "x": 0.34448242,
+      "y": 0.40885417,
+      "width": 0.02197266,
+      "height": 0.08854166
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "sync",
+      "index": 1,
+      "x": 0.42382812,
+      "y": 0.421875,
+      "width": 0.03515626,
+      "height": 0.0625
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "aes",
+      "index": 1,
+      "x": 0.51757812,
+      "y": 0.42813889,
+      "width": 0.109375,
+      "height": 0.04997222
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "analog",
+      "index": 1,
+      "x": 0.69335938,
+      "y": 0.42813889,
+      "width": 0.109375,
+      "height": 0.04997222
+    },
+    {
+      "image": "connector-map",
+      "layout": "onboard",
+      "group": "line-out",
+      "index": 1,
+      "x": 0.85351562,
+      "y": 0.42813889,
+      "width": 0.109375,
+      "height": 0.04997222
+    },
+    {
+      "image": "connector-map",
+      "layout": "mic",
+      "group": "mic",
+      "index": 1,
+      "x": 0.08886719,
+      "y": 0.73594965,
+      "width": 0.09570312,
+      "height": 0.0437257
+    },
+    {
+      "image": "connector-map",
+      "layout": "line",
+      "group": "line",
+      "index": 1,
+      "x": 0.33105469,
+      "y": 0.73594965,
+      "width": 0.09570312,
+      "height": 0.0437257
+    },
+    {
+      "image": "connector-map",
+      "layout": "out",
+      "group": "out",
+      "index": 1,
+      "x": 0.57324219,
+      "y": 0.73594965,
+      "width": 0.09570312,
+      "height": 0.0437257
+    },
+    {
+      "image": "connector-map",
+      "layout": "digital",
+      "group": "digital",
+      "index": 1,
+      "x": 0.81542969,
+      "y": 0.73594965,
+      "width": 0.09570312,
+      "height": 0.0437257
+    },
+    {
+      "image": "connector-map",
+      "layout": "dante",
+      "group": "primary",
+      "index": 1,
+      "x": 0.19628906,
+      "y": 0.84027778,
+      "width": 0.03613282,
+      "height": 0.04861111
+    },
+    {
+      "image": "connector-map",
+      "layout": "dante",
+      "group": "secondary",
+      "index": 1,
+      "x": 0.24511719,
+      "y": 0.84027778,
+      "width": 0.03613281,
+      "height": 0.04861111
+    },
+    {
+      "image": "connector-map",
+      "layout": "sdi",
+      "group": "in",
+      "index": 1,
+      "x": 0.515625,
+      "y": 0.84201389,
+      "width": 0.03515625,
+      "height": 0.0625
+    },
+    {
+      "image": "connector-map",
+      "layout": "sdi",
+      "group": "out",
+      "index": 1,
+      "x": 0.57421875,
+      "y": 0.84201389,
+      "width": 0.03515625,
+      "height": 0.0625
+    },
+    {
+      "image": "connector-map",
+      "layout": "coax",
+      "group": "in",
+      "index": 1,
+      "x": 0.83886719,
+      "y": 0.84201389,
+      "width": 0.03515625,
+      "height": 0.0625
+    },
+    {
+      "image": "connector-map",
+      "layout": "coax",
+      "group": "out",
+      "index": 1,
+      "x": 0.89746094,
+      "y": 0.84201389,
+      "width": 0.03515625,
+      "height": 0.0625
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "role": "thumbnail",
+      "file": "connector-map.png",
+      "source": "panel",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork.",
+      "sha256": "1328dd80992908fe0c208ddfb90f7f041a9a5b4613acad7ea1ea6a4eba8e0ca6"
+    },
+    "rack-front": {
+      "file": "rackview.png",
+      "role": "front",
+      "source": "panel",
+      "sha256": "9023c06d238a0a8942204e6d6f0a1d946b160bc924ae9d43098e8b3fc325b8bc",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  }
+}

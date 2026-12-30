@@ -1,0 +1,2414 @@
+{
+  "protocolVersion": "2.3.0",
+  "entryId": "arri-fbs-1",
+  "revision": 4,
+  "catalogVersion": "2.3.0",
+  "manufacturer": "ARRI",
+  "name": "FBS-1 Fiber Base Station",
+  "subName": "FBS-1",
+  "category": "video",
+  "hardwareRevision": "FBS-1 K2.0051088 · 6 GPI / 4 GPO configuration. Board revision unspecified.",
+  "product": "https://www.arri.com/en/live-systems/live-camera-components/live-production-system-lps-1",
+  "roots": [
+    "base"
+  ],
+  "profiles": {
+    "base": {
+      "kind": "device",
+      "model": "FBS-1",
+      "rackSizeRu": 2,
+      "layout": "base",
+      "sources": [
+        "product",
+        "order",
+        "front",
+        "rear",
+        "spec",
+        "config",
+        "release"
+      ]
+    },
+    "sm": {
+      "kind": "sfp",
+      "manufacturer": "Riedel",
+      "model": "MN-Z-SFP-RT-SM-1310-25",
+      "layout": "sm",
+      "sources": [
+        "ip",
+        "status",
+        "config",
+        "sm"
+      ]
+    },
+    "mm": {
+      "kind": "sfp",
+      "manufacturer": "Riedel",
+      "model": "MN-Z-SFP-RT-MM-850-25",
+      "layout": "mm",
+      "sources": [
+        "ip",
+        "status",
+        "config",
+        "mm"
+      ]
+    }
+  },
+  "layouts": {
+    "base": {
+      "io": [
+        {
+          "id": "return",
+          "name": "RETURN IN",
+          "legend": "RETURN IN",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 4,
+          "connectionMode": "direct",
+          "channels": [
+            "input"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Four SDI return inputs up to 3G for the camera adapter",
+            "Rows 1 to 4 from top to bottom"
+          ],
+          "sources": [
+            "rear",
+            "video",
+            "spec",
+            "pins"
+          ]
+        },
+        {
+          "id": "sdi3-1",
+          "name": "3G-SDI OUT (1)",
+          "legend": "(1) 3G-SDI OUT",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 4,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Bank 1, outputs 1 to 4 from top to bottom",
+            "Four single links or one quad link",
+            "Phase assignment depends on the HFR mode"
+          ],
+          "sources": [
+            "rear",
+            "video",
+            "spec",
+            "pins",
+            "rearphoto"
+          ]
+        },
+        {
+          "id": "sdi3-2",
+          "name": "3G-SDI OUT (2)",
+          "legend": "(2) 3G-SDI OUT",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 4,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Bank 2, outputs 1 to 4 from top to bottom",
+            "Four single links or one quad link",
+            "Phase assignment depends on the HFR mode"
+          ],
+          "sources": [
+            "rear",
+            "video",
+            "spec",
+            "pins",
+            "rearphoto"
+          ]
+        },
+        {
+          "id": "sdi12",
+          "name": "12G-SDI OUT",
+          "legend": "12G-SDI OUT",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 4,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Four single links up to 12G or two dual-link 6G pairs",
+            "Outputs 1–2 carry live video and 3–4 carry even and odd frames in UHD HFR mode"
+          ],
+          "sources": [
+            "rear",
+            "video",
+            "spec",
+            "pins"
+          ]
+        },
+        {
+          "id": "hd",
+          "name": "HD OUT",
+          "legend": "HD OUT 1 / 2",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 2,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Downconverted HD outputs 1 and 2, progressive or interlaced",
+            "Live outputs in HFR mode"
+          ],
+          "sources": [
+            "rear",
+            "video",
+            "spec",
+            "pins"
+          ]
+        },
+        {
+          "id": "ref-in",
+          "name": "REF IN",
+          "legend": "REF IN",
+          "category": "reference",
+          "connector": "bnc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "input"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Analog black burst or tri-level sync input, lower right"
+          ],
+          "sources": [
+            "rear",
+            "timing",
+            "status",
+            "spec",
+            "pins"
+          ]
+        },
+        {
+          "id": "mon",
+          "name": "MON",
+          "legend": "MON",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "SDI monitor output up to 3G with optional status overlay",
+            "Live monitor in HFR mode"
+          ],
+          "sources": [
+            "rear",
+            "video",
+            "spec",
+            "pins"
+          ]
+        },
+        {
+          "id": "rcp",
+          "name": "RCP PoE",
+          "legend": "RCP PoE",
+          "category": "network",
+          "connector": "rj45",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Remote control panel with PoE, upper right"
+          ],
+          "sources": [
+            "rear",
+            "spec",
+            "status",
+            "rearphoto"
+          ]
+        },
+        {
+          "id": "comms",
+          "name": "INTERCOM / TALLY / PGM",
+          "legend": "INTERCOM / TALLY / PGM",
+          "connector": "db25",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "ENG and PROD intercom in and out",
+            "Two program audio inputs",
+            "Red and green tally inputs"
+          ],
+          "sources": [
+            "rear",
+            "comms",
+            "pins",
+            "cable",
+            "status",
+            "rearphoto"
+          ],
+          "subIoGroups": [
+            {
+              "id": "intercom",
+              "name": "Intercom",
+              "category": "audio",
+              "channels": [
+                "output",
+                "input",
+                "output",
+                "input"
+              ],
+              "channelNames": [
+                "ENG out",
+                "ENG in",
+                "PROD out",
+                "PROD in"
+              ]
+            },
+            {
+              "id": "program",
+              "name": "Program",
+              "category": "audio",
+              "channels": [
+                "input",
+                "input"
+              ],
+              "channelNames": [
+                "PGM 1",
+                "PGM 2"
+              ]
+            },
+            {
+              "id": "tally",
+              "name": "Tally",
+              "category": "control",
+              "channels": [
+                "input",
+                "input"
+              ],
+              "channelNames": [
+                "Red tally",
+                "Green tally"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-out",
+          "name": "REF OUT",
+          "legend": "REF OUT",
+          "category": "reference",
+          "connector": "bnc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Active genlock output, upper left",
+            "Requires power. Source selection affects the output."
+          ],
+          "sources": [
+            "rear",
+            "timing",
+            "status",
+            "spec",
+            "pins"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "front",
+          "name": "RCP/MGM PoE",
+          "legend": "RCP/MGM PoE",
+          "category": "network",
+          "connector": "rj45",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Front RJ45 for a remote control panel or web management",
+            "One shared connection with PoE"
+          ],
+          "sources": [
+            "front",
+            "spec",
+            "status",
+            "frontphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "ref-loop",
+          "name": "REF LOOP",
+          "legend": "REF LOOP",
+          "category": "reference",
+          "connector": "bnc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Passive loop output from REF IN, upper right"
+          ],
+          "sources": [
+            "rear",
+            "timing",
+            "status",
+            "spec",
+            "pins"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "mgm1",
+          "name": "MGM PORT 1",
+          "legend": "MGM PORT 1",
+          "category": "network",
+          "connector": "rj45",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Web management, diagnostics and updates, lower right"
+          ],
+          "sources": [
+            "rear",
+            "spec",
+            "status",
+            "rearphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "mgm2",
+          "name": "MGM PORT 2",
+          "legend": "MGM PORT 2",
+          "category": "network",
+          "connector": "rj45",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Web management, diagnostics and updates, lower left"
+          ],
+          "sources": [
+            "rear",
+            "spec",
+            "status",
+            "rearphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "audio-out",
+          "name": "AUDIO OUT",
+          "legend": "AUDIO1 OUT / AUDIO2 OUT",
+          "category": "audio",
+          "connector": "xlr-3",
+          "quantity": 2,
+          "connectionMode": "direct",
+          "channels": [
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "XLR3M male plugs, left pair",
+            "Balanced analog line or digital AES output"
+          ],
+          "sources": [
+            "rear",
+            "audio",
+            "status",
+            "pins",
+            "face",
+            "rearphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "tc",
+          "name": "TC IN",
+          "legend": "TC IN",
+          "category": "reference",
+          "connector": "bnc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "input"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Analog linear timecode input, lower left"
+          ],
+          "sources": [
+            "rear",
+            "timing",
+            "status",
+            "spec",
+            "pins"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "tunnel",
+          "name": "ETH TUNNEL",
+          "legend": "ETH TUNNEL",
+          "category": "network",
+          "connector": "rj45",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Independent 1 Gb/s Ethernet tunnel, upper left"
+          ],
+          "sources": [
+            "rear",
+            "spec",
+            "status",
+            "rearphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "aux-tp",
+          "name": "AUX TP IN",
+          "legend": "AUX TP IN",
+          "category": "video",
+          "connector": "bnc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "input"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "SDI input up to 12G for a teleprompter or additional return video"
+          ],
+          "sources": [
+            "rear",
+            "spec",
+            "face",
+            "rearphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "aux",
+          "name": "AUX FIBER",
+          "legend": "AUX FIBER",
+          "category": "video",
+          "connector": "lc",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "channels": [
+            "bidirectional",
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Neutrik opticalCON housing with direct LC mating",
+            "Two passive 1550 nm optical tunnels, each treated as bidirectional",
+            "No fixed transmit or receive polarity assigned"
+          ],
+          "sources": [
+            "rear",
+            "spec",
+            "face",
+            "rearphoto"
+          ],
+          "channelNames": [
+            "Optical path 1",
+            "Optical path 2"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "audio-in",
+          "name": "AUDIO IN",
+          "legend": "AUDIO1 IN / AUDIO2 IN",
+          "category": "audio",
+          "connector": "xlr-3",
+          "quantity": 2,
+          "connectionMode": "direct",
+          "channels": [
+            "input"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "XLR3F female sockets, right pair",
+            "Balanced analog line or digital AES input"
+          ],
+          "sources": [
+            "rear",
+            "audio",
+            "status",
+            "pins",
+            "face",
+            "rearphoto"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "gpio",
+          "name": "GPIO",
+          "legend": "GPIO",
+          "category": "control",
+          "connector": "db15-2-row",
+          "quantity": 1,
+          "connectionMode": "breakout",
+          "channels": [
+            "input",
+            "input",
+            "input",
+            "input",
+            "input",
+            "input",
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Six GPI inputs and four GPO outputs on one DB15",
+            "GPI 3 is reserved for CALL.",
+            "This configuration uses GPI 5 and 6. Check hardware support on other units."
+          ],
+          "sources": [
+            "rear",
+            "comms",
+            "spec",
+            "pins",
+            "status",
+            "rearphoto"
+          ],
+          "channelNames": [
+            "GPI 1",
+            "GPI 2",
+            "GPI 3 · CALL reserved",
+            "GPI 4",
+            "GPI 5",
+            "GPI 6",
+            "GPO 1",
+            "GPO 2",
+            "GPO 3",
+            "GPO 4"
+          ],
+          "hiddenByDefault": true
+        },
+        {
+          "id": "camera",
+          "name": "CAMERA LEMO",
+          "legend": "CAMERA",
+          "category": "fiber-hybrid",
+          "connector": "lemo-3k",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "LEMO 3K hybrid plug for SMPTE 311M cable",
+            "One bidirectional camera link with returns, control and power."
+          ],
+          "sources": [
+            "rear",
+            "pins",
+            "face",
+            "config",
+            "video"
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "name": "25GbE SFP28",
+          "keys": [
+            "primary",
+            "secondary"
+          ],
+          "menu": "sfp28"
+        }
+      ],
+      "sources": [
+        "front",
+        "rear",
+        "spec",
+        "pins",
+        "face",
+        "rearphoto",
+        "frontphoto",
+        "ip",
+        "status",
+        "video",
+        "audio",
+        "comms",
+        "timing",
+        "cable"
+      ]
+    },
+    "sm": {
+      "io": [
+        {
+          "id": "media",
+          "name": "25GbE · SM",
+          "legend": "ST 2110 / SFP28",
+          "category": "network",
+          "connector": "lc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Riedel MN-Z-SFP-RT-SM-1310-25",
+            "One 25GbE full-duplex LC/UPC connection",
+            "Single-mode at 1310 nm",
+            "Up to 10 km. ARRI shows OS2."
+          ],
+          "sources": [
+            "ip",
+            "status",
+            "config",
+            "sm"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "ip",
+        "status",
+        "config",
+        "sm"
+      ]
+    },
+    "mm": {
+      "io": [
+        {
+          "id": "media",
+          "name": "25GbE · MM",
+          "legend": "ST 2110 / SFP28",
+          "category": "network",
+          "connector": "lc",
+          "quantity": 1,
+          "connectionMode": "direct",
+          "channels": [
+            "bidirectional"
+          ],
+          "pattern": "{I/O NAME}",
+          "functions": [
+            "Riedel MN-Z-SFP-RT-MM-850-25",
+            "One 25GbE full-duplex LC/UPC connection",
+            "Multimode at 850 nm",
+            "Up to 100 m. ARRI shows OM4."
+          ],
+          "sources": [
+            "ip",
+            "status",
+            "config",
+            "mm"
+          ]
+        }
+      ],
+      "positions": [],
+      "sources": [
+        "ip",
+        "status",
+        "config",
+        "mm"
+      ]
+    }
+  },
+  "menus": {
+    "sfp28": {
+      "kind": "sfp",
+      "family": "SFP28 · 25GbE ST 2110",
+      "options": [
+        "sm",
+        "mm"
+      ],
+      "sources": [
+        "rear",
+        "ip",
+        "status",
+        "config",
+        "sm",
+        "mm"
+      ]
+    }
+  },
+  "sources": {
+    "product": {
+      "url": "https://www.arri.com/en/live-systems/live-camera-components/live-production-system-lps-1",
+      "section": "LPS-1 Fiber Base Station interfaces and technical data. The adjacent camera adapter has different connectors.",
+      "revision": null,
+      "accessed": "2026-12-22"
+    },
+    "order": {
+      "url": "https://shop.arri.com/ALEXA-35-Multicam-Extension-Set-Std./K0.0056227",
+      "section": "K0.0056227 extension set, included components. The FBS-1 line gives the standalone hardware identity K2.0051088.",
+      "revision": null,
+      "accessed": "2026-12-21"
+    },
+    "release": {
+      "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/software-and-firmware-updates-for-live-production-system-lps-1",
+      "section": "Downloads, English LPS-1 user manual for SUP 1.6.0, posted 16 December 2026. Document reference only.",
+      "revision": null,
+      "accessed": "2026-12-21"
+    },
+    "front": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=7",
+      "section": "§2 and §2.1, pp. 7–8. 19-inch 2U chassis, front drawing items 1–6 and rack mounting.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-21"
+    },
+    "rear": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=8",
+      "section": "§2.2, pp. 8–11. Rear overview and sections A, B and C. Read by connector name and label.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-22"
+    },
+    "video": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=26",
+      "section": "§5.4, pp. 26–30. Output banks, return selection and both HFR diagrams on p. 30.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-21"
+    },
+    "audio": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=31",
+      "section": "§5.5, pp. 31–33. Line/AES selection only. Use pp. 11 and 66 for sex.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-21"
+    },
+    "timing": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=33",
+      "section": "§§5.6–5.7, pp. 33–36. Genlock and timecode source selection.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-21"
+    },
+    "comms": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=37",
+      "section": "§§5.8–5.10, pp. 37–42. Intercom, GPIO setup, matrix and network tally.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-22"
+    },
+    "ip": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=43",
+      "section": "§5.11, pp. 43–46. Suggested SFP28 modules, 25GbE, redundancy and media networks.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-21"
+    },
+    "status": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=49",
+      "section": "§5.12, pp. 48–49. Status views for audio, intercom, sync, GPIO, Ethernet and 25G primary/secondary.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-21"
+    },
+    "spec": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=63",
+      "section": "§10.1.1, p. 63. FBS-1 technical data, socket counts and formats.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-22"
+    },
+    "pins": {
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf#page=65",
+      "section": "§10.2, pp. 65–66. Hybrid, BNC, DB15, DB25 and XLR contact diagrams viewed from the user side. The FCA-1 tables start on p. 67.",
+      "revision": "ARRI LPS-1 User Manual 1.6.0 EN · December 2026 · D4510008918 / K11839",
+      "accessed": "2026-12-22"
+    },
+    "face": {
+      "url": "https://www.arri.com/resource/blob/233346/5bc7083ade4ccb787a2166abd463432a/2-1-2-alexa-35-live-multicam-system-lps-1-fiber-base-station-data.pdf",
+      "section": "p. 1. Rear connector table and full rear photo. LEMO plug, XLR genders, factory LBUS and two SFP28 positions.",
+      "revision": "Configuration Overview 2.1.2 / 2024.07",
+      "accessed": "2026-12-21"
+    },
+    "config": {
+      "url": "https://www.arri.com/resource/blob/73098/57a7e6a9cc9430f2490256e6e93c5a7c/configuration-overview-catalogue-complete-data.pdf#page=36",
+      "section": "pp. 29, 35–36. Base station, tactical adapters and ST 2110 examples with ARRI part number, LC/UPC patch cords and Riedel optics.",
+      "revision": "2.1.2 / 2024.07 · 2.2.1 / 2026.06 · 2.2.2 / 2026.09",
+      "accessed": "2026-12-21"
+    },
+    "rearphoto": {
+      "url": "https://www.arri.com/resource/blob/368074/872206f4de6a2815c19347df26d53d56/lps-1-fiber-station-fbs-1-rear-data.jpg",
+      "section": "ARRI LPS-1, Fiber Base Station interfaces. FBS-1 straight-on rear photograph, full image 2000 × 1500.",
+      "revision": null,
+      "accessed": "2026-12-21"
+    },
+    "frontphoto": {
+      "url": "https://www.arri.com/resource/blob/368072/9ca5b146d5b363c2f7fcac349ad20fef/lps-1-fiber-station-fbs-1-front-table-data.jpg",
+      "section": "ARRI LPS-1, Fiber Base Station. Front three-quarter image, finishes and fastener check only.",
+      "revision": null,
+      "accessed": "2026-12-21"
+    },
+    "cable": {
+      "url": "https://shop.arri.com/LPS-1-FBS-Intercom-Tally-PGM-Cable/K2.0051808",
+      "section": "ARRI K2.0051808 product description. ENG and PROD both ways, two program inputs, two tally inputs.",
+      "revision": null,
+      "accessed": "2026-12-22"
+    },
+    "sm": {
+      "url": "https://www.riedel.net/produkt/distributed-video-networks/mediornet-ip/virtu/mn-z-sfp-rt-sm-1310-25/",
+      "section": "Riedel MN-Z-SFP-RT-SM-1310-25, item 1913010. Single-mode 25GE SFP28.",
+      "revision": null,
+      "accessed": "2026-12-21"
+    },
+    "mm": {
+      "url": "https://www.riedel.net/produkt/distributed-video-networks/mediornet-ip/virtu/mn-z-sfp-rt-mm-850-25/",
+      "section": "Riedel MN-Z-SFP-RT-MM-850-25, item 1913011. Multimode 25GE SFP28.",
+      "revision": null,
+      "accessed": "2026-12-21"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "ARRI K2.0051088 is the standalone 19-inch 2U Fiber Base Station in the LPS-1 system. No camera, FCA-1 or external adapters are included.",
+      "The base has 37 physical connectors and 54 logical ports. The front has one RJ45 and the rear has 36 connectors in scope. Factory-only LBUS and mains power are excluded.",
+      "AUX TP IN is above MON. The two HD sockets below them and the three output banks bring the video output total to 15. SDI and HFR assignments change without adding connectors.",
+      "REF OUT and REF LOOP are separate outputs above TC IN and REF IN. The equipment label, setup and technical table identify TC as input only.",
+      "The rear panel photograph, section C and the pinouts agree on two XLR3M outputs followed by two XLR3F inputs. The audio chapter reverses these connector genders.",
+      "This configuration uses six GPI and four GPO as in section 5.9. GPI 3 is reserved for CALL. Pages 63 and 65 document units where inputs 5 and 6 may be unavailable.",
+      "One DB25 contains Intercom (four Audio ports), Program (two Audio inputs) and Tally (two Control inputs).",
+      "CAMERA is one bidirectional LEMO 3K system link under FIBER HYBRID.",
+      "AUX FIBER accepts LC directly. One physical connector carries two passive 1550 nm paths, modeled as bidirectional under Video.",
+      "The upper SFP28 cage is primary and the lower one is secondary. Both ship empty. Each optional Riedel module adds one duplex LC network interface. The fitted drawing illustrates media choices and imposes no position restriction.",
+      "ST 2022-7 redundancy requires two optics. Confirm the switch, optics and software entitlement separately. Embedded signals and IP streams add no sockets.",
+      "Pinouts face the equipment. No unlisted AUX TP IN, Ethernet or auxiliary optical pin assignments are inferred. Factory LBUS has no public FBS-1 service table.",
+      "The rear overview, three rear details, front elevation and SFP28 illustration use original measurements. Every region identifies a single connector on its own layout."
+    ],
+    "openQuestions": []
+  },
+  "assets": {
+    "rear-overview": {
+      "role": "thumbnail",
+      "file": "rear.png",
+      "sha256": "0854b6de63f020951870c153a2cd03643eee7b2a89712da4851e8127a2a9a20b",
+      "source": "rearphoto",
+      "rights": "Permission: The artwork owner authorizes public distribution with the official StudioWire Device Collection. Attribution: Original schematic by StudioWire IO, based on ARRI FBS-1 documentation."
+    },
+    "video-and-timing": {
+      "role": "rear",
+      "file": "video.png",
+      "sha256": "c4991b6a2a44219e35a842d00597287bdb0be56373cd6ce5b397fedc995dad07",
+      "source": "rearphoto",
+      "rights": "Permission: The artwork owner authorizes public distribution with the official StudioWire Device Collection. Attribution: Original schematic by StudioWire IO, based on ARRI FBS-1 documentation."
+    },
+    "audio-and-network": {
+      "role": "rear",
+      "file": "data.png",
+      "sha256": "de52ec57f693ecba4fdfd9be1320fc381c9de0208337443d8ced2243a39d8383",
+      "source": "rearphoto",
+      "rights": "Permission: The artwork owner authorizes public distribution with the official StudioWire Device Collection. Attribution: Original schematic by StudioWire IO, based on ARRI FBS-1 documentation."
+    },
+    "optical-links": {
+      "role": "rear",
+      "file": "fiber.png",
+      "sha256": "9afb2fdb3161f60fe09f163cde77dad3523dc6c194c776365cf61e6b9d0bf9b9",
+      "source": "rearphoto",
+      "rights": "Permission: The artwork owner authorizes public distribution with the official StudioWire Device Collection. Attribution: Original schematic by StudioWire IO, based on ARRI FBS-1 documentation."
+    },
+    "front-panel": {
+      "role": "front",
+      "file": "front.png",
+      "sha256": "9bfcf3854c7b56651d59df00d77621a73600b697115f097f10cf8d2995ea737f",
+      "source": "front",
+      "rights": "Permission: The artwork owner authorizes public distribution with the official StudioWire Device Collection. Attribution: Original schematic by StudioWire IO, based on ARRI FBS-1 documentation."
+    },
+    "sfp28-options": {
+      "role": "elevation",
+      "file": "optics.png",
+      "sha256": "68e0209e955c8964723876db8a242ba0b05d8b8f6b225882a343af9ffa51a471",
+      "source": "status",
+      "rights": "Permission: The artwork owner authorizes public distribution with the official StudioWire Device Collection. Attribution: Original schematic by StudioWire IO, based on ARRI FBS-1 documentation."
+    },
+    "rack-front": {
+      "file": "rackview.png",
+      "role": "front",
+      "source": "front",
+      "sha256": "2bc0522a2d11e93bd25064f5e7b8797cfd0e7c43b475a4cecab3db08150bbb57",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "pinouts": [
+    {
+      "layout": "base",
+      "group": "camera",
+      "index": 1,
+      "connector": "lemo-3k",
+      "view": "LEMO 3K plug · rear equipment face. 1 above 2. Left to right 4/3 and 5/6. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Fiber A · SM17 · yellow",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "Fiber B · SM17 · blue",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "Control + · C02E · red",
+          "source": "pins"
+        },
+        {
+          "number": "4",
+          "assignment": "Control − · C02E · clear",
+          "source": "pins"
+        },
+        {
+          "number": "5",
+          "assignment": "Power − · P03EA · black",
+          "source": "pins"
+        },
+        {
+          "number": "6",
+          "assignment": "Power + · P03EA · white",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "mon",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "hd",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "hd",
+      "index": 2,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 2,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 3,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 4,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 2,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 3,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 4,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi12",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi12",
+      "index": 2,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi12",
+      "index": 3,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "sdi12",
+      "index": 4,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "return",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "return",
+      "index": 2,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "return",
+      "index": 3,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "return",
+      "index": 4,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Serial digital video · 75 Ω",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "gpio",
+      "index": 1,
+      "connector": "db15-2-row",
+      "view": "DB15 female · rear equipment face. Upper row 8 → 1. Lower row 15 → 9. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "GPI 1",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "GPI 2",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "GPI 3 · CALL reservation, see p. 38",
+          "source": "pins"
+        },
+        {
+          "number": "4",
+          "assignment": "GPI 4",
+          "source": "pins"
+        },
+        {
+          "number": "5",
+          "assignment": "n.c. / GPI 5 · hardware dependent",
+          "source": "pins"
+        },
+        {
+          "number": "6",
+          "assignment": "n.c. / GPI 6 · hardware dependent",
+          "source": "pins"
+        },
+        {
+          "number": "7",
+          "assignment": "GPO 1 +",
+          "source": "pins"
+        },
+        {
+          "number": "8",
+          "assignment": "GPO 1 −",
+          "source": "pins"
+        },
+        {
+          "number": "9",
+          "assignment": "Ground",
+          "source": "pins"
+        },
+        {
+          "number": "10",
+          "assignment": "GPO 2 +",
+          "source": "pins"
+        },
+        {
+          "number": "11",
+          "assignment": "GPO 2 −",
+          "source": "pins"
+        },
+        {
+          "number": "12",
+          "assignment": "GPO 3 +",
+          "source": "pins"
+        },
+        {
+          "number": "13",
+          "assignment": "GPO 3 −",
+          "source": "pins"
+        },
+        {
+          "number": "14",
+          "assignment": "GPO 4 +",
+          "source": "pins"
+        },
+        {
+          "number": "15",
+          "assignment": "GPO 4 −",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "comms",
+      "index": 1,
+      "connector": "db25",
+      "view": "DB25 female · rear equipment face. Upper row 13 → 1. Lower row 25 → 14. ARRI p. 66.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "ENG receive X · output, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "ENG receive Y · output, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "ENG ground",
+          "source": "pins"
+        },
+        {
+          "number": "4",
+          "assignment": "ENG transmit X · input, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "5",
+          "assignment": "ENG transmit Y · input, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "6",
+          "assignment": "PGM 1 X · input, 0 / −20 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "7",
+          "assignment": "PGM 1 Y · input, 0 / −20 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "8",
+          "assignment": "PGM 1 ground",
+          "source": "pins"
+        },
+        {
+          "number": "9",
+          "assignment": "AUX ground",
+          "source": "pins"
+        },
+        {
+          "number": "10",
+          "assignment": "Unconnected",
+          "source": "pins"
+        },
+        {
+          "number": "11",
+          "assignment": "Red tally X · input pair 11/12",
+          "source": "pins"
+        },
+        {
+          "number": "12",
+          "assignment": "Red tally Y · input pair 11/12",
+          "source": "pins"
+        },
+        {
+          "number": "13",
+          "assignment": "Chassis ground",
+          "source": "pins"
+        },
+        {
+          "number": "14",
+          "assignment": "PROD receive X · output, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "15",
+          "assignment": "PROD receive Y · output, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "16",
+          "assignment": "PROD ground",
+          "source": "pins"
+        },
+        {
+          "number": "17",
+          "assignment": "PROD transmit X · input, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "18",
+          "assignment": "PROD transmit Y · input, 0 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "19",
+          "assignment": "PGM 2 X · input, 0 / −20 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "20",
+          "assignment": "PGM 2 Y · input, 0 / −20 dBu",
+          "source": "pins"
+        },
+        {
+          "number": "21",
+          "assignment": "PGM 2 ground",
+          "source": "pins"
+        },
+        {
+          "number": "22",
+          "assignment": "Unconnected",
+          "source": "pins"
+        },
+        {
+          "number": "23",
+          "assignment": "Unconnected",
+          "source": "pins"
+        },
+        {
+          "number": "24",
+          "assignment": "Green tally X · input pair 24/25",
+          "source": "pins"
+        },
+        {
+          "number": "25",
+          "assignment": "Green tally Y · input pair 24/25",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "ref-out",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Genlock · REF group, 10 kΩ heading",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "tc",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Linear timecode · input on FBS-1",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "ref-loop",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Genlock · REF group, 10 kΩ heading",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "ref-in",
+      "index": 1,
+      "connector": "bnc",
+      "view": "BNC · rear equipment face, center only. ARRI p. 65.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Genlock · REF group, 10 kΩ heading",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "audio-out",
+      "index": 1,
+      "connector": "xlr-3",
+      "view": "XLR3M · rear equipment face. 1 left, 2 right, 3 below. ARRI p. 66.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Shield",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "Signal +",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "Signal −",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "audio-out",
+      "index": 2,
+      "connector": "xlr-3",
+      "view": "XLR3M · rear equipment face. 1 left, 2 right, 3 below. ARRI p. 66.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Shield",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "Signal +",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "Signal −",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "audio-in",
+      "index": 1,
+      "connector": "xlr-3",
+      "view": "XLR3F · rear equipment face. 2 left, 1 right, 3 below. ARRI p. 66.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Shield",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "Signal +",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "Signal −",
+          "source": "pins"
+        }
+      ]
+    },
+    {
+      "layout": "base",
+      "group": "audio-in",
+      "index": 2,
+      "connector": "xlr-3",
+      "view": "XLR3F · rear equipment face. 2 left, 1 right, 3 below. ARRI p. 66.",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Shield",
+          "source": "pins"
+        },
+        {
+          "number": "2",
+          "assignment": "Signal +",
+          "source": "pins"
+        },
+        {
+          "number": "3",
+          "assignment": "Signal −",
+          "source": "pins"
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "aux",
+      "index": 1,
+      "x": 0.26763371,
+      "y": 0.39527479,
+      "width": 0.03757648,
+      "height": 0.06631143
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "camera",
+      "index": 1,
+      "x": 0.26984409,
+      "y": 0.54642583,
+      "width": 0.0342609,
+      "height": 0.06046042
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "aux-tp",
+      "index": 1,
+      "x": 0.38036313,
+      "y": 0.38649828,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "mon",
+      "index": 1,
+      "x": 0.38036313,
+      "y": 0.44695869,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "hd",
+      "index": 1,
+      "x": 0.38036313,
+      "y": 0.50741911,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "hd",
+      "index": 2,
+      "x": 0.38036313,
+      "y": 0.56787953,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 1,
+      "x": 0.42236037,
+      "y": 0.38649828,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 2,
+      "x": 0.42236037,
+      "y": 0.44695869,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 3,
+      "x": 0.42236037,
+      "y": 0.50741911,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 4,
+      "x": 0.42236037,
+      "y": 0.56787953,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 1,
+      "x": 0.46435761,
+      "y": 0.38649828,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 2,
+      "x": 0.46435761,
+      "y": 0.44695869,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 3,
+      "x": 0.46435761,
+      "y": 0.50741911,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 4,
+      "x": 0.46435761,
+      "y": 0.56787953,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 1,
+      "x": 0.50580225,
+      "y": 0.38649828,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 2,
+      "x": 0.50580225,
+      "y": 0.44695869,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 3,
+      "x": 0.50580225,
+      "y": 0.50741911,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 4,
+      "x": 0.50580225,
+      "y": 0.56787953,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "return",
+      "index": 1,
+      "x": 0.54779949,
+      "y": 0.38649828,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "return",
+      "index": 2,
+      "x": 0.54779949,
+      "y": 0.44695869,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "return",
+      "index": 3,
+      "x": 0.54779949,
+      "y": 0.50741911,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "return",
+      "index": 4,
+      "x": 0.54779949,
+      "y": 0.56787953,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "gpio",
+      "index": 1,
+      "x": 0.62295244,
+      "y": 0.36211907,
+      "width": 0.0574699,
+      "height": 0.03705639
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "comms",
+      "index": 1,
+      "x": 0.60886126,
+      "y": 0.43233117,
+      "width": 0.08565226,
+      "height": 0.03705639
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "ref-out",
+      "index": 1,
+      "x": 0.60140122,
+      "y": 0.51619563,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "tc",
+      "index": 1,
+      "x": 0.60140122,
+      "y": 0.57568088,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "ref-loop",
+      "index": 1,
+      "x": 0.64616144,
+      "y": 0.51619563,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "ref-in",
+      "index": 1,
+      "x": 0.64616144,
+      "y": 0.57568088,
+      "width": 0.03205052,
+      "height": 0.05655975
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "audio-out",
+      "index": 1,
+      "x": 0.72794553,
+      "y": 0.39917546,
+      "width": 0.03315571,
+      "height": 0.05851008
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "audio-out",
+      "index": 2,
+      "x": 0.77602131,
+      "y": 0.39917546,
+      "width": 0.03315571,
+      "height": 0.05851008
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "audio-in",
+      "index": 1,
+      "x": 0.8240971,
+      "y": 0.39917546,
+      "width": 0.03315571,
+      "height": 0.05851008
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "audio-in",
+      "index": 2,
+      "x": 0.87217288,
+      "y": 0.39917546,
+      "width": 0.03315571,
+      "height": 0.05851008
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "tunnel",
+      "index": 1,
+      "x": 0.81415038,
+      "y": 0.53862449,
+      "width": 0.03647128,
+      "height": 0.04680807
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "mgm2",
+      "index": 1,
+      "x": 0.81415038,
+      "y": 0.58738289,
+      "width": 0.03647128,
+      "height": 0.04680807
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "rcp",
+      "index": 1,
+      "x": 0.8589106,
+      "y": 0.53862449,
+      "width": 0.03647128,
+      "height": 0.04680807
+    },
+    {
+      "image": "rear-overview",
+      "layout": "base",
+      "group": "mgm1",
+      "index": 1,
+      "x": 0.8589106,
+      "y": 0.58738289,
+      "width": 0.03647128,
+      "height": 0.04680807
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "aux-tp",
+      "index": 1,
+      "x": 0.20055,
+      "y": 0.28899265,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "mon",
+      "index": 1,
+      "x": 0.20055,
+      "y": 0.40433088,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "hd",
+      "index": 1,
+      "x": 0.20055,
+      "y": 0.51966912,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "hd",
+      "index": 2,
+      "x": 0.20055,
+      "y": 0.63500735,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 1,
+      "x": 0.28066667,
+      "y": 0.28899265,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 2,
+      "x": 0.28066667,
+      "y": 0.40433088,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 3,
+      "x": 0.28066667,
+      "y": 0.51966912,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-1",
+      "index": 4,
+      "x": 0.28066667,
+      "y": 0.63500735,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 1,
+      "x": 0.36078333,
+      "y": 0.28899265,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 2,
+      "x": 0.36078333,
+      "y": 0.40433088,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 3,
+      "x": 0.36078333,
+      "y": 0.51966912,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi3-2",
+      "index": 4,
+      "x": 0.36078333,
+      "y": 0.63500735,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 1,
+      "x": 0.43984583,
+      "y": 0.28899265,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 2,
+      "x": 0.43984583,
+      "y": 0.40433088,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 3,
+      "x": 0.43984583,
+      "y": 0.51966912,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "sdi12",
+      "index": 4,
+      "x": 0.43984583,
+      "y": 0.63500735,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "return",
+      "index": 1,
+      "x": 0.5199625,
+      "y": 0.28899265,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "return",
+      "index": 2,
+      "x": 0.5199625,
+      "y": 0.40433088,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "return",
+      "index": 3,
+      "x": 0.5199625,
+      "y": 0.51966912,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "return",
+      "index": 4,
+      "x": 0.5199625,
+      "y": 0.63500735,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "gpio",
+      "index": 1,
+      "x": 0.66332917,
+      "y": 0.24248529,
+      "width": 0.10963333,
+      "height": 0.07069118
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "comms",
+      "index": 1,
+      "x": 0.63644792,
+      "y": 0.37642647,
+      "width": 0.16339583,
+      "height": 0.07069118
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "ref-out",
+      "index": 1,
+      "x": 0.62221667,
+      "y": 0.53641176,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "tc",
+      "index": 1,
+      "x": 0.62221667,
+      "y": 0.64988971,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "ref-loop",
+      "index": 1,
+      "x": 0.70760417,
+      "y": 0.53641176,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "video-and-timing",
+      "layout": "base",
+      "group": "ref-in",
+      "index": 1,
+      "x": 0.70760417,
+      "y": 0.64988971,
+      "width": 0.06114167,
+      "height": 0.10789706
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "audio-out",
+      "index": 1,
+      "x": 0.29786667,
+      "y": 0.31197059,
+      "width": 0.063,
+      "height": 0.11117647
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "audio-out",
+      "index": 2,
+      "x": 0.38921667,
+      "y": 0.31197059,
+      "width": 0.063,
+      "height": 0.11117647
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "audio-in",
+      "index": 1,
+      "x": 0.48056667,
+      "y": 0.31197059,
+      "width": 0.063,
+      "height": 0.11117647
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "audio-in",
+      "index": 2,
+      "x": 0.57191667,
+      "y": 0.31197059,
+      "width": 0.063,
+      "height": 0.11117647
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "tunnel",
+      "index": 1,
+      "x": 0.46166667,
+      "y": 0.57694118,
+      "width": 0.0693,
+      "height": 0.08894118
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "mgm2",
+      "index": 1,
+      "x": 0.46166667,
+      "y": 0.66958824,
+      "width": 0.0693,
+      "height": 0.08894118
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "rcp",
+      "index": 1,
+      "x": 0.54671667,
+      "y": 0.57694118,
+      "width": 0.0693,
+      "height": 0.08894118
+    },
+    {
+      "image": "audio-and-network",
+      "layout": "base",
+      "group": "mgm1",
+      "index": 1,
+      "x": 0.54671667,
+      "y": 0.66958824,
+      "width": 0.0693,
+      "height": 0.08894118
+    },
+    {
+      "image": "optical-links",
+      "layout": "base",
+      "group": "aux",
+      "index": 1,
+      "x": 0.44046667,
+      "y": 0.30867647,
+      "width": 0.07026667,
+      "height": 0.124
+    },
+    {
+      "image": "optical-links",
+      "layout": "base",
+      "group": "camera",
+      "index": 1,
+      "x": 0.4446,
+      "y": 0.59132353,
+      "width": 0.06406667,
+      "height": 0.11305882
+    },
+    {
+      "image": "front-panel",
+      "layout": "base",
+      "group": "front",
+      "index": 1,
+      "x": 0.12701854,
+      "y": 0.57213159,
+      "width": 0.03518693,
+      "height": 0.04579476
+    },
+    {
+      "image": "sfp28-options",
+      "layout": "sm",
+      "group": "media",
+      "index": 1,
+      "x": 0.09416667,
+      "y": 0.30294118,
+      "width": 0.13666667,
+      "height": 0.14558824
+    },
+    {
+      "image": "sfp28-options",
+      "layout": "mm",
+      "group": "media",
+      "index": 1,
+      "x": 0.09416667,
+      "y": 0.58014706,
+      "width": 0.13666667,
+      "height": 0.14558824
+    }
+  ],
+  "documentationLinks": [
+    {
+      "name": "Product page",
+      "url": "https://www.arri.com/en/live-systems/live-camera-components/live-production-system-lps-1"
+    },
+    {
+      "name": "LPS-1 user manual",
+      "url": "https://www.arri.com/resource/blob/412868/884caf60bb7a9253de61f47a25acef71/lps-1-sup-1-6-0-user-manual-en-data.pdf"
+    },
+    {
+      "name": "FBS-1 connector overview",
+      "url": "https://www.arri.com/resource/blob/233346/5bc7083ade4ccb787a2166abd463432a/2-1-2-alexa-35-live-multicam-system-lps-1-fiber-base-station-data.pdf"
+    },
+    {
+      "name": "Software and downloads",
+      "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/software-and-firmware-updates-for-live-production-system-lps-1"
+    }
+  ]
+}
