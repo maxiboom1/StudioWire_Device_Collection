@@ -1,0 +1,285 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-jx5869",
+  "revision": 2,
+  "manufacturer": "Calrec Audio",
+  "name": "JX5869 - 4 balanced AES3 inputs",
+  "subName": "JX5869",
+  "category": "audio",
+  "hardwareRevision": "JX5869 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=28",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "JX5869",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 2
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "aes-in",
+          "name": "AES3 IN",
+          "legend": "AES IN 1–4",
+          "connector": "xlr-3",
+          "category": "audio",
+          "channels": [
+            "input"
+          ],
+          "quantity": 4,
+          "functions": [
+            "Female XLR-3, 110 ohm balanced AES3"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=94",
+      "section": "Hydra2 Installation Manual p. 94, JX5869 front panel and specification and wiring information",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=28",
+      "section": "Hydra2 I/O Product Guide p. 28, JX5869 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, JX5869 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 2 slots. Host hardware and project wiring excluded.",
+      "One AES3 circuit per connector. Each circuit transports two audio channels. Switchable input SRC.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket.",
+      "Use JX5869 from the heading and p. 79. The AES IN face and specification identify inputs despite the JB5896 reference in the paragraph."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "JX5869 · Panel and pinout (p. 94)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=94"
+    },
+    {
+      "name": "JX5869 · Product guide and photograph (p. 28)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=28"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "pinouts": [
+    {
+      "layout": "card",
+      "group": "aes-in",
+      "index": 1,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "aes-in",
+      "index": 2,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "aes-in",
+      "index": 3,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "aes-in",
+      "index": 4,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "61257469b53ea20e3fdd1e591d7a08bcc79d09e1f9d5f61793d910db6e9f8a6e",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "babd61bde244cf627784cdc46be44faca8b07403a204584d46c1fbb18bbc6a77",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-in",
+      "index": 1,
+      "x": 0.45666667,
+      "y": 0.26544118,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-in",
+      "index": 2,
+      "x": 0.45666667,
+      "y": 0.38602941,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-in",
+      "index": 3,
+      "x": 0.45666667,
+      "y": 0.50661765,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "aes-in",
+      "index": 4,
+      "x": 0.45666667,
+      "y": 0.62647059,
+      "width": 0.06333333,
+      "height": 0.11176471
+    }
+  ]
+}

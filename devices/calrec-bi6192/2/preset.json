@@ -1,0 +1,194 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-bi6192",
+  "revision": 2,
+  "manufacturer": "Calrec Audio",
+  "name": "BI6192 - Dante with network redundancy",
+  "subName": "BI6192",
+  "category": "network",
+  "hardwareRevision": "BI6192 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=24",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "BI6192",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart",
+        "allocation"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 1
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart",
+        "allocation"
+      ],
+      "io": [
+        {
+          "id": "primary",
+          "name": "Dante primary",
+          "legend": "PRIMARY",
+          "connector": "rj45",
+          "category": "network",
+          "channels": [
+            "bidirectional"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Gigabit Dante primary network jack"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        },
+        {
+          "id": "secondary",
+          "name": "Dante secondary",
+          "legend": "SECONDARY",
+          "connector": "rj45",
+          "category": "network",
+          "channels": [
+            "bidirectional"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Gigabit Dante redundant network jack"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=90",
+      "section": "Hydra2 Installation Manual p. 90, BI6192 front panel and specification",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=24",
+      "section": "Hydra2 I/O Product Guide p. 24, BI6192 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, BI6192 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "allocation": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=20",
+      "section": "Hydra2 Modular I/O Box Bandwidth, p. 20",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 1 slot. Host hardware and project wiring excluded.",
+      "Primary and secondary share one redundant interface. Per direction, 64 channels at 44.1 or 48 kHz and 32 at 96 kHz.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket.",
+      "Use BI6192 from pp. 20 and 90 and the guide pp. 17 and 24. BI6119 on p. 79 is a conflicting table label."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "BI6192 · Panel and specification (p. 90)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=90"
+    },
+    {
+      "name": "BI6192 · Product guide and photograph (p. 24)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=24"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "21fb8b5a2bd92e437fa2c1cfc49cde4db25924e78ac422b659a1ace41eff1e47",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "613a86bf5fc31368c28af7f9c6f364183f368a788f0e53f6dc6a03fe7db8aa14",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "primary",
+      "index": 1,
+      "x": 0.47875,
+      "y": 0.3375,
+      "width": 0.0425,
+      "height": 0.08676471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "secondary",
+      "index": 1,
+      "x": 0.47875,
+      "y": 0.58676471,
+      "width": 0.0425,
+      "height": 0.08676471
+    }
+  ]
+}

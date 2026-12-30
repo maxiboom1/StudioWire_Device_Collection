@@ -1,0 +1,284 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-ad6365",
+  "revision": 2,
+  "manufacturer": "Calrec Audio",
+  "name": "AD6365 - 4 transformer-isolated mic/line inputs",
+  "subName": "AD6365",
+  "category": "audio",
+  "hardwareRevision": "AD6365 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=22",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "AD6365",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 2
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "mic-line",
+          "name": "Mic/line IN",
+          "legend": "MIC/LINE IN 1–4",
+          "connector": "xlr-3",
+          "category": "audio",
+          "channels": [
+            "input"
+          ],
+          "quantity": 4,
+          "functions": [
+            "Female XLR-3, transformer-isolated balanced analogue mic/line input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=85",
+      "section": "Hydra2 Installation Manual p. 85, AD6365 front panel and specification and wiring information",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=22",
+      "section": "Hydra2 I/O Product Guide p. 22, AD6365 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, AD6365 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 2 slots. Host hardware and project wiring excluded.",
+      "One input per XLR, each with switchable phantom power.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "AD6365 · Panel and pinout (p. 85)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=85"
+    },
+    {
+      "name": "AD6365 · Product guide and photograph (p. 22)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=22"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "pinouts": [
+    {
+      "layout": "card",
+      "group": "mic-line",
+      "index": 1,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "mic-line",
+      "index": 2,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "mic-line",
+      "index": 3,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "layout": "card",
+      "group": "mic-line",
+      "index": 4,
+      "connector": "xlr-3",
+      "view": "Connector side of device female XLR-3",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Ground",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Positive",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Negative",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "7ba208e4bbecb797f62737d0ceb0de70103663db0d2892749e5f9e7e3e718a45",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "090269b29103dc2630cdbcffa83dc10ad73b664fc5fa0b9afd03a05fa89495e8",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "mic-line",
+      "index": 1,
+      "x": 0.45666667,
+      "y": 0.26544118,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "mic-line",
+      "index": 2,
+      "x": 0.45666667,
+      "y": 0.38602941,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "mic-line",
+      "index": 3,
+      "x": 0.45666667,
+      "y": 0.50661765,
+      "width": 0.06333333,
+      "height": 0.11176471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "mic-line",
+      "index": 4,
+      "x": 0.45666667,
+      "y": 0.62647059,
+      "width": 0.06333333,
+      "height": 0.11176471
+    }
+  ]
+}

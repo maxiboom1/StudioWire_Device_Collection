@@ -1,0 +1,483 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-wy5859",
+  "revision": 2,
+  "manufacturer": "Calrec Audio",
+  "name": "WY5859 - 8 GP inputs and 16 normally open outputs",
+  "subName": "WY5859",
+  "category": "control",
+  "hardwareRevision": "WY5859 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=36",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "WY5859",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 1
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "gpio",
+          "name": "GPIO",
+          "legend": "8 IN / 16 OUT NORMALLY OPEN",
+          "connector": "dd-50",
+          "connectionMode": "breakout",
+          "quantity": 1,
+          "pattern": "{I/O NAME}-{0}",
+          "functions": [
+            "Female DD-50 with eight opto-isolated inputs",
+            "Sixteen normally open relay pairs"
+          ],
+          "sources": [
+            "manual",
+            "guide"
+          ],
+          "subIoGroups": [
+            {
+              "id": "gpi",
+              "name": "GPI",
+              "category": "control",
+              "channels": [
+                "input",
+                "input",
+                "input",
+                "input",
+                "input",
+                "input",
+                "input",
+                "input"
+              ],
+              "channelNames": [
+                "GPI 1",
+                "GPI 2",
+                "GPI 3",
+                "GPI 4",
+                "GPI 5",
+                "GPI 6",
+                "GPI 7",
+                "GPI 8"
+              ]
+            },
+            {
+              "id": "gpo",
+              "name": "GPO",
+              "category": "control",
+              "channels": [
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output",
+                "output"
+              ],
+              "channelNames": [
+                "GPO 1",
+                "GPO 2",
+                "GPO 3",
+                "GPO 4",
+                "GPO 5",
+                "GPO 6",
+                "GPO 7",
+                "GPO 8",
+                "GPO 9",
+                "GPO 10",
+                "GPO 11",
+                "GPO 12",
+                "GPO 13",
+                "GPO 14",
+                "GPO 15",
+                "GPO 16"
+              ]
+            }
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=102",
+      "section": "Hydra2 Installation Manual p. 102, WY5859 front panel and GP input and output pin tables",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=36",
+      "section": "Hydra2 I/O Product Guide p. 36, WY5859 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, WY5859 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 1 slot. Host hardware and project wiring excluded.",
+      "One port per opto input or independent relay. NO, NC, common and supply contacts do not create additional ports.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "WY5859 · Panel and pinout (p. 102)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=102"
+    },
+    {
+      "name": "WY5859 · Product guide and photograph (p. 36)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=36"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "pinouts": [
+    {
+      "layout": "card",
+      "group": "gpio",
+      "index": 1,
+      "connector": "dd-50",
+      "view": "Wiring side of mating male DD-50 cable connector",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "GPI 1 +",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "GPI 2 -",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "GPI 4 +",
+          "source": "manual"
+        },
+        {
+          "number": "4",
+          "assignment": "GPI 5 -",
+          "source": "manual"
+        },
+        {
+          "number": "5",
+          "assignment": "GPI 7 +",
+          "source": "manual"
+        },
+        {
+          "number": "6",
+          "assignment": "GPI 8 -",
+          "source": "manual"
+        },
+        {
+          "number": "7",
+          "assignment": "GPO 2 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "8",
+          "assignment": "GPO 3 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "9",
+          "assignment": "GPO 5 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "10",
+          "assignment": "GPO 6 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "11",
+          "assignment": "GPO 8 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "12",
+          "assignment": "GPO 9 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "13",
+          "assignment": "GPO 11 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "14",
+          "assignment": "GPO 12 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "15",
+          "assignment": "GPO 14 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "16",
+          "assignment": "GPO 15 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "17",
+          "assignment": "Supply +5 V",
+          "source": "manual"
+        },
+        {
+          "number": "18",
+          "assignment": "GPI 2 +",
+          "source": "manual"
+        },
+        {
+          "number": "19",
+          "assignment": "GPI 3 -",
+          "source": "manual"
+        },
+        {
+          "number": "20",
+          "assignment": "GPI 5 +",
+          "source": "manual"
+        },
+        {
+          "number": "21",
+          "assignment": "GPI 6 -",
+          "source": "manual"
+        },
+        {
+          "number": "22",
+          "assignment": "GPI 8 +",
+          "source": "manual"
+        },
+        {
+          "number": "23",
+          "assignment": "GPO 1 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "24",
+          "assignment": "GPO 3 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "25",
+          "assignment": "GPO 4 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "26",
+          "assignment": "GPO 6 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "27",
+          "assignment": "GPO 7 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "28",
+          "assignment": "GPO 9 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "29",
+          "assignment": "GPO 10 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "30",
+          "assignment": "GPO 12 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "31",
+          "assignment": "GPO 13 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "32",
+          "assignment": "GPO 15 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "33",
+          "assignment": "GPO 16 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "34",
+          "assignment": "GPI 1 -",
+          "source": "manual"
+        },
+        {
+          "number": "35",
+          "assignment": "GPI 3 +",
+          "source": "manual"
+        },
+        {
+          "number": "36",
+          "assignment": "GPI 4 -",
+          "source": "manual"
+        },
+        {
+          "number": "37",
+          "assignment": "GPI 6 +",
+          "source": "manual"
+        },
+        {
+          "number": "38",
+          "assignment": "GPI 7 -",
+          "source": "manual"
+        },
+        {
+          "number": "39",
+          "assignment": "GPO 1 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "40",
+          "assignment": "GPO 2 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "41",
+          "assignment": "GPO 4 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "42",
+          "assignment": "GPO 5 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "43",
+          "assignment": "GPO 7 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "44",
+          "assignment": "GPO 8 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "45",
+          "assignment": "GPO 10 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "46",
+          "assignment": "GPO 11 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "47",
+          "assignment": "GPO 13 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "48",
+          "assignment": "GPO 14 NO -",
+          "source": "manual"
+        },
+        {
+          "number": "49",
+          "assignment": "GPO 16 NO +",
+          "source": "manual"
+        },
+        {
+          "number": "50",
+          "assignment": "Supply 0 V",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "82ecd9d8c7de3f1d3d92bdada98348bf925c500a8cb43b14bd09c67094001e97",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "c3f75b6f152fbd5e2b0586895887ed99929d4d73d2705929393ca1cc8e816851",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "gpio",
+      "index": 1,
+      "x": 0.4875,
+      "y": 0.36911765,
+      "width": 0.02958333,
+      "height": 0.26838235
+    }
+  ]
+}

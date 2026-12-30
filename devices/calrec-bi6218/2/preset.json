@@ -1,0 +1,180 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-bi6218",
+  "revision": 2,
+  "manufacturer": "Calrec Audio",
+  "name": "BI6218 - Waves SoundGrid",
+  "subName": "BI6218",
+  "category": "network",
+  "hardwareRevision": "BI6218 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=23",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "BI6218",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "waves",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 1
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "waves",
+        "guide",
+        "fit",
+        "types",
+        "frame",
+        "chart"
+      ],
+      "io": [
+        {
+          "id": "soundgrid",
+          "name": "SoundGrid",
+          "legend": "SoundGrid1 / SoundGrid2",
+          "connector": "rj45",
+          "category": "network",
+          "channels": [
+            "bidirectional"
+          ],
+          "quantity": 2,
+          "functions": [
+            "Gigabit SoundGrid network jack"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual",
+            "waves",
+            "guide"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=88",
+      "section": "Hydra2 Installation Manual p. 88, BI6218 front panel and specification",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "waves": {
+      "url": "https://www.waves.com/1lib/pdf/live/calrec-manual.pdf#page=7",
+      "section": "Waves Calrec SoundGrid I/O User Guide, pp. 3 and 7, hardware and connectors",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=23",
+      "section": "Hydra2 I/O Product Guide p. 23, BI6218 front photograph and interfaces",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16–17, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, BI6218 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 1 slot. Host hardware and project wiring excluded.",
+      "Both Ethernet ports are documented by Waves. One cable supports 64 channels in each direction at 48 kHz across the card.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "BI6218 · Panel and specification (p. 88)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=88"
+    },
+    {
+      "name": "Waves · SoundGrid ports 1 and 2 (p. 7)",
+      "url": "https://www.waves.com/1lib/pdf/live/calrec-manual.pdf#page=7"
+    },
+    {
+      "name": "BI6218 · Product guide and photograph (p. 23)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=23"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "05e52f6e254d5a954546423e2f0327cf3c3ca3f6d1d8a3ea5a5bff3107d38072",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "d8470835b2acd2600ea07eda6bf04f23766fd2afa40744c0bb535b6675e702ef",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "soundgrid",
+      "index": 1,
+      "x": 0.47875,
+      "y": 0.3375,
+      "width": 0.0425,
+      "height": 0.08676471
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "soundgrid",
+      "index": 2,
+      "x": 0.47875,
+      "y": 0.58676471,
+      "width": 0.0425,
+      "height": 0.08676471
+    }
+  ]
+}
