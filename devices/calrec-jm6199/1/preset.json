@@ -1,0 +1,240 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-jm6199",
+  "revision": 1,
+  "manufacturer": "Calrec Audio",
+  "name": "JM6199 - MADI I/O with BNC and fixed 491-254 duplex LC",
+  "subName": "JM6199",
+  "category": "audio",
+  "hardwareRevision": "JM6199 Hydra2 modular I/O card with Calrec 491-254 duplex LC fitted. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=98",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "JM6199",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "optical",
+        "fit",
+        "guide",
+        "types",
+        "housing",
+        "chassis"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 1
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "optical",
+        "fit",
+        "guide",
+        "types",
+        "housing",
+        "chassis"
+      ],
+      "io": [
+        {
+          "id": "madi-in",
+          "name": "MADI BNC IN",
+          "legend": "IN",
+          "connector": "bnc",
+          "category": "audio",
+          "channels": [
+            "input"
+          ],
+          "quantity": 1,
+          "functions": [
+            "BNC jack for the MADI input stream selected between BNC and optical LC."
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual",
+            "guide"
+          ]
+        },
+        {
+          "id": "madi-out",
+          "name": "MADI BNC OUT",
+          "legend": "OUT",
+          "connector": "bnc",
+          "category": "audio",
+          "channels": [
+            "output"
+          ],
+          "quantity": 1,
+          "functions": [
+            "BNC jack carrying the same MADI output stream as LC transmit."
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual",
+            "guide"
+          ]
+        },
+        {
+          "id": "madi-lc-in",
+          "name": "MADI LC IN",
+          "legend": "SFP I/O",
+          "connector": "lc",
+          "category": "audio",
+          "channels": [
+            "input"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Receive (Rx) on the fitted 491-254 duplex LC pair. Select LC or BNC for the single MADI input stream."
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual",
+            "optical"
+          ]
+        },
+        {
+          "id": "madi-lc-out",
+          "name": "MADI LC OUT",
+          "legend": "SFP I/O",
+          "connector": "lc",
+          "category": "audio",
+          "channels": [
+            "output"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Transmit (Tx) on the fitted 491-254 duplex LC pair. The BNC output carries the same MADI stream simultaneously."
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual",
+            "optical"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=98",
+      "section": "Hydra2 Installation Manual p. 98, JM6199 front panel, source selection, simultaneous outputs and specification",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-31"
+    },
+    "optical": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=36",
+      "section": "Hydra2 Installation Manual p. 36, FDDI SFP 491-254, duplex terminations and the 491-254 row of the SFP table",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-31"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Hydra2 Installation Manual p. 79, JM6199 slot width and installation order",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-31"
+    },
+    "guide": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=32",
+      "section": "Hydra2 I/O Product Guide p. 32, JM6199 front panel photograph and MADI specification",
+      "revision": null,
+      "accessed": "2026-12-31"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide p. 17, modular I/O card types, JM6199",
+      "revision": null,
+      "accessed": "2026-12-31"
+    },
+    "housing": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=32",
+      "section": "Hydra2 Installation Manual p. 32, SFP overview, duplex LC connector form only",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-31"
+    },
+    "chassis": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=76",
+      "section": "Hydra2 Installation Manual pp. 74 and 76–77, modular I/O chassis, typical card population and central interface",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-31"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "One Hydra2 slot. The fixed configuration includes Calrec 491-254 with one duplex LC pair at the SFP I/O location.",
+      "Four wireable MADI endpoints. INPUT SELECT chooses the BNC or LC input. Both outputs carry the same stream simultaneously.",
+      "At 48 kHz the card accepts 56 or 64 channels and sends 64. The endpoints represent streams.",
+      "The BNC jacks are mapped separately. The optical legend identifies receive and transmit together because their installed positions are unverified."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "JM6199 · Panel and MADI operation (p. 98)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=98"
+    },
+    {
+      "name": "491-254 · Duplex LC specification (p. 36)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=36"
+    },
+    {
+      "name": "JM6199 · Photograph and specification (p. 32)",
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=32"
+    },
+    {
+      "name": "Hydra2 · Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "assets": {
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "6b7720c9000009def541baec844790f4449ab1a53e6d2bdd5095a7ded2c3fa00",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "9e59e7401a1070013f1e8640584b2540f176712f7b5ac01ade77f87758351bcd",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "madi-in",
+      "index": 1,
+      "x": 0.48166667,
+      "y": 0.39705882,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "madi-out",
+      "index": 1,
+      "x": 0.48041667,
+      "y": 0.54191176,
+      "width": 0.03916667,
+      "height": 0.06911765
+    }
+  ]
+}

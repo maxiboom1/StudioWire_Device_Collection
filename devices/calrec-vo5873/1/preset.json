@@ -1,0 +1,310 @@
+{
+  "protocolVersion": "2.3.0",
+  "catalogVersion": "2.3.0",
+  "entryId": "calrec-vo5873",
+  "revision": 1,
+  "manufacturer": "Calrec Audio",
+  "name": "VO5873 - Dual SDI de-embedder",
+  "subName": "VO5873",
+  "category": "video",
+  "hardwareRevision": "VO5873 Hydra2 modular I/O card. PCB revision unspecified.",
+  "product": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=104",
+  "roots": [
+    "card"
+  ],
+  "profiles": {
+    "card": {
+      "kind": "frame_card",
+      "model": "VO5873",
+      "layout": "card",
+      "sources": [
+        "manual",
+        "fit",
+        "types",
+        "frame",
+        "chart",
+        "allocation"
+      ],
+      "frameFamily": "calrec",
+      "slotSpan": 3
+    }
+  },
+  "layouts": {
+    "card": {
+      "sources": [
+        "manual",
+        "fit",
+        "types",
+        "frame",
+        "chart",
+        "allocation"
+      ],
+      "io": [
+        {
+          "id": "sdi-in",
+          "name": "SDI IN",
+          "legend": "IN / DE-EMBED 1\u20132",
+          "connector": "bnc",
+          "category": "video",
+          "channels": [
+            "input"
+          ],
+          "quantity": 2,
+          "functions": [
+            "SD/HD/3G SDI input on BNC jack"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        },
+        {
+          "id": "sdi-thru",
+          "name": "SDI THRU",
+          "legend": "THRU 1\u20132",
+          "connector": "bnc",
+          "category": "video",
+          "channels": [
+            "output"
+          ],
+          "quantity": 2,
+          "functions": [
+            "BNC jack, unchanged signal from matching input"
+          ],
+          "connectionMode": "direct",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ]
+        },
+        {
+          "id": "metadata",
+          "name": "Metadata OUT",
+          "legend": "METADATA OUT",
+          "connector": "db25",
+          "category": "control",
+          "channels": [
+            "output",
+            "output",
+            "output",
+            "output"
+          ],
+          "quantity": 1,
+          "functions": [
+            "Male DB25, differential Dolby E metadata outputs dependent on fitted decoders"
+          ],
+          "connectionMode": "breakout",
+          "pattern": "{I/O NAME}-{0}",
+          "sources": [
+            "manual"
+          ],
+          "channelNames": [
+            "Metadata OUT 1",
+            "Metadata OUT 2",
+            "Metadata OUT 3",
+            "Metadata OUT 4"
+          ]
+        }
+      ],
+      "positions": []
+    }
+  },
+  "menus": {},
+  "sources": {
+    "manual": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=104",
+      "section": "Hydra2 Installation Manual p. 104, VO5873 front panel and metadata wiring and decoder options",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "fit": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79",
+      "section": "Modular I/O card options, slot widths and installation order, p. 79",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    },
+    "types": {
+      "url": "https://calrec.com/wp-content/uploads/2019/03/Hydra2-IO-Product-Guide-web.pdf#page=17",
+      "section": "Hydra2 I/O Product Guide pp. 16\u201317, chassis overview and Modular I/O Card Types",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "frame": {
+      "url": "https://www.synthax.co.uk/calrec/calrec-i-o-options/calrec-modular-chassis/calrec-modular-io-boxes/#tab-supported-cards",
+      "section": "Synthax UK, Calrec Modular I/O Boxes (EE5833-3), Supported Cards",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "chart": {
+      "url": "https://www.synthax.co.uk/uploads/redactor/Calrec%20Hydra2%20-%20Modular%20IO%20-%20Supported%20Cards%20-%20Synthax%20Audio%20UK_31_05_2018.png",
+      "section": "Synthax UK, Hydra2 supported card chart, VO5873 row",
+      "revision": null,
+      "accessed": "2026-12-28"
+    },
+    "allocation": {
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=20",
+      "section": "Hydra2 Modular I/O Box Bandwidth, p. 20",
+      "revision": "926-153 Issue 27",
+      "accessed": "2026-12-28"
+    }
+  },
+  "review": {
+    "method": "documentation",
+    "checks": [
+      "Calrec EE5833-3 modular I/O frame, 3 slots. Host hardware and project wiring excluded.",
+      "Fixed external panel only. Each THRU preserves its matching SDI input, including audio. The male DB25 carries four metadata outputs. Metadata availability depends on optional 491-102 Dolby E decoders. Decoder quantity and assignments are unspecified.",
+      "Upright equipment face. Each mapped connector corresponds to one external socket."
+    ],
+    "openQuestions": []
+  },
+  "documentationLinks": [
+    {
+      "name": "VO5873 \u00B7 Panel and pinout (p. 104)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=104"
+    },
+    {
+      "name": "Hydra2 \u00B7 Card widths and slot order (p. 79)",
+      "url": "https://calrec.com/wp-content/uploads/2019/10/Hydra2-Installation-manual-926-153-Iss-27-Lo.pdf#page=79"
+    }
+  ],
+  "pinouts": [
+    {
+      "layout": "card",
+      "group": "metadata",
+      "index": 1,
+      "connector": "db25",
+      "view": "Wiring side of mating female DB25 cable connector, documented pins only",
+      "contacts": [
+        {
+          "number": "1",
+          "assignment": "Metadata OUT 1 \u002B",
+          "source": "manual"
+        },
+        {
+          "number": "2",
+          "assignment": "Metadata OUT 2 \u002B",
+          "source": "manual"
+        },
+        {
+          "number": "3",
+          "assignment": "Metadata OUT 1 ground",
+          "source": "manual"
+        },
+        {
+          "number": "4",
+          "assignment": "Metadata OUT 3 \u002B",
+          "source": "manual"
+        },
+        {
+          "number": "5",
+          "assignment": "Metadata OUT 4 \u002B",
+          "source": "manual"
+        },
+        {
+          "number": "6",
+          "assignment": "Metadata OUT 3 ground",
+          "source": "manual"
+        },
+        {
+          "number": "14",
+          "assignment": "Metadata OUT 1 -",
+          "source": "manual"
+        },
+        {
+          "number": "15",
+          "assignment": "Metadata OUT 2 -",
+          "source": "manual"
+        },
+        {
+          "number": "16",
+          "assignment": "Metadata OUT 2 ground",
+          "source": "manual"
+        },
+        {
+          "number": "17",
+          "assignment": "Metadata OUT 3 -",
+          "source": "manual"
+        },
+        {
+          "number": "18",
+          "assignment": "Metadata OUT 4 -",
+          "source": "manual"
+        },
+        {
+          "number": "19",
+          "assignment": "Metadata OUT 4 ground",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "connector-map": {
+      "file": "connector-map.png",
+      "role": "thumbnail",
+      "source": "manual",
+      "sha256": "0f9d77c32f04a5b7d7af5058a1fa2b369c2948972e2344f3d715deba3e785f1a",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    },
+    "card-front": {
+      "file": "cardview.png",
+      "role": "front",
+      "source": "manual",
+      "sha256": "a1e7bffacee7989996f55a2767d296bfd19d1f79c650faa4ff02e7c0a5584393",
+      "rights": "Permission: Anyone may use, copy, modify and redistribute this artwork for any purpose, including commercial use. No credit or additional permission is required. Attribution: StudioWire IO generated artwork."
+    }
+  },
+  "regions": [
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "sdi-in",
+      "index": 1,
+      "x": 0.42458333,
+      "y": 0.24705882,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "sdi-thru",
+      "index": 1,
+      "x": 0.42458333,
+      "y": 0.38897059,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "sdi-in",
+      "index": 2,
+      "x": 0.42458333,
+      "y": 0.5375,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "sdi-thru",
+      "index": 2,
+      "x": 0.42458333,
+      "y": 0.67867647,
+      "width": 0.03916667,
+      "height": 0.06911765
+    },
+    {
+      "image": "connector-map",
+      "layout": "card",
+      "group": "metadata",
+      "index": 1,
+      "x": 0.53791667,
+      "y": 0.39926471,
+      "width": 0.0225,
+      "height": 0.19264706
+    }
+  ]
+}
